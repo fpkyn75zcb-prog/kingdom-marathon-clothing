@@ -570,8 +570,7 @@ footer a{font-weight:700}
 .pack p{margin:0;color:var(--muted);font-size:13.5px;line-height:1.55;font-weight:600}
 .pack-price{display:flex;align-items:baseline;gap:10px;margin-top:14px;flex-wrap:wrap}
 .pack-price b{font-size:27px;font-weight:900}
-.pack-price s{color:var(--faint);font-weight:700}
-.pack-price .save{background:#e7f2e9;color:#1d6b3c;border-radius:999px;padding:5px 11px;
+.pack-price .soon{background:#e7f2e9;color:#1d6b3c;border-radius:999px;padding:5px 11px;
   font-size:12px;font-weight:900}
 .pack button{margin-top:16px;min-height:52px;border-radius:999px;border:0;background:var(--ink);
   color:#fff;font-weight:900;font-size:14.5px;width:100%}
@@ -588,13 +587,12 @@ footer a{font-weight:700}
 .mix-total{text-align:right;min-width:170px}
 .mix-total .mt-now{font-size:28px;font-weight:900;line-height:1.1}
 .mix-total .mt-was{color:var(--faint);font-weight:700;font-size:13.5px}
-.mix-total .mt-save{color:#1d6b3c;font-weight:900;font-size:13.5px}
+.mix-total .mt-save{color:var(--muted);font-weight:900;font-size:13.5px}
 .mix-add{margin-top:16px;width:100%;min-height:56px;border-radius:999px;border:0;background:var(--ink);
   color:#fff;font-weight:900;font-size:15.5px}
 .mix-add.added{background:#1d6b3c}
 .deals-note{margin-top:14px;color:var(--faint);font-size:12.5px;font-weight:600;line-height:1.55}
-.tally-row.save{color:#1d6b3c}
-.tally-row.save b{color:#1d6b3c}
+.deals-note button{background:none;border:0;padding:0;font:inherit;font-weight:900;color:var(--ink);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
 
 /* ---------- qr app instructions ---------- */
 .qr-card>img{width:min(300px,72vw);border-radius:24px;padding:0;background:transparent}
@@ -945,7 +943,7 @@ footer a{font-weight:700}
       <a href="#wanted">Most wanted</a>
       <a href="#browse">Shop all</a>
       <a href="#" data-seeall>See all designs</a>
-      <a href="#deals">Deals &amp; bundles</a>
+      <a href="#deals">Sets &amp; bundles</a>
       <a href="#faq">FAQ</a>
       <a href="#qr">Scan &amp; shop</a>
     </nav>
@@ -1047,11 +1045,11 @@ footer a{font-weight:700}
   </section>
 
   <!-- ======= deals & bundles ======= -->
-  <section class="deals wrap" id="deals" aria-label="Deals and bundles">
+  <section class="deals wrap" id="deals" aria-label="Sets and bundles">
     <div class="deals-head">
       <div>
-        <h2>Deals &amp; bundles</h2>
-        <p>Don't buy one-offs. Mix and match, dress the whole family, and save on every pack — Christmas and New Year packs are up now.</p>
+        <h2>Sets &amp; bundles</h2>
+        <p>Dress the whole family: couples, full fits and family sets at their regular totals. <b>Bundle savings are coming soon</b> — join the waiting list to get them first. Christmas and New Year sets are up now.</p>
       </div>
       <div class="season-chips" aria-label="Holiday packs">
         <span class="on"><b>●</b> Christmas &amp; New Year — now</span>
@@ -1062,7 +1060,7 @@ footer a{font-weight:700}
     <div class="pack-grid" id="packGrid"></div>
     <div class="mixbox">
       <h3>Mix &amp; match — build your own bundle</h3>
-      <p>Pick any two live pieces and save <b>$10</b>. Add a third and save <b>$20</b>. Any design, any department — your colors and sizes get picked piece by piece at checkout.</p>
+      <p>Pick any two or three live pieces and build your own set — any design, any department. Your set totals the <b>regular price of each piece</b>, exactly what checkout charges; bundle savings are coming soon. Colors and sizes get picked piece by piece at checkout.</p>
       <div class="mix-row">
         <div><label for="mixA">First piece</label><select id="mixA"></select></div>
         <div><label for="mixB">Second piece</label><select id="mixB"></select></div>
@@ -1075,7 +1073,7 @@ footer a{font-weight:700}
       </div>
       <button class="mix-add" id="mixAdd">Add my bundle to bag</button>
     </div>
-    <p class="deals-note">Bundle prices above are the deal prices for the pack. Each piece checks out on its own page at the official store, where your final total is confirmed — if the store total doesn't match the pack price yet, the deal is being loaded there. Big sizes (3XL +$5 · 4XL +$10 · 5XL +$15) add per piece.</p>
+    <p class="deals-note">Set prices above are the regular totals of the pieces in each set — the same prices checkout charges, piece by piece at the official store, where your final total is confirmed before you pay. Bundle discounts and promo codes aren&rsquo;t live yet; <button type="button" data-drop-open>join the waiting list</button> to get them first. Big sizes (3XL +$5 · 4XL +$10 · 5XL +$15) add per piece.</p>
   </section>
 
   <!-- ======= trust ======= -->
@@ -1199,15 +1197,15 @@ footer a{font-weight:700}
             </div>
           </details>
           <details>
-            <summary>Do bundle and pack prices apply at checkout?</summary>
+            <summary>Do bundle and set prices apply at checkout?</summary>
             <div class="faq-a">
-              <p>Bundle and pack prices on this page are the deal prices for those sets, tallied in your bag so you can see your savings. Each piece still checks out on its own page at the official store, where your <b>final total is confirmed before you pay</b>. If a store total doesn&rsquo;t match a pack price yet, that deal is still being loaded there &mdash; contact us before paying and we&rsquo;ll sort it out. Big-size pricing (3XL +$5 &middot; 4XL +$10 &middot; 5XL +$15) adds per piece.</p>
+              <p>Straight talk: <b>bundle discounts and promo codes aren&rsquo;t live yet</b> &mdash; our store platform doesn&rsquo;t support them today, so we don&rsquo;t promise them here. Every set on this page is priced at the <b>regular total of its pieces</b> (KING + QUEEN $59.98, Full Fit $84.98, Family Set $89.97), the same prices checkout charges, with your <b>final total confirmed before you pay</b>. Bundle savings are coming &mdash; join the waiting list on the drop list to get them first. Big-size pricing (3XL +$5 &middot; 4XL +$10 &middot; 5XL +$15) adds per piece.</p>
             </div>
           </details>
           <details>
             <summary>Can I order for my family, church, team or event?</summary>
             <div class="faq-a">
-              <p>Yes &mdash; family sets, couples sets, church groups, reunions and team orders are exactly what the marathon is about. Start with the <a href="#deals">deals &amp; bundles</a> (mix &amp; match saves $10 on two pieces, $20 on three), and for larger group orders <a href="mailto:fogleunlimited@muse.ai?subject=Kingdom%20Marathon%20group%20order">email us</a> or call <a href="tel:+12146319007">214-631-9007</a> with the design, sizes and quantities so we can help you plan timing &mdash; made-to-order pieces need production time, so order ahead of your event date.</p>
+              <p>Yes &mdash; family sets, couples sets, church groups, reunions and team orders are exactly what the marathon is about. Start with the <a href="#deals">sets &amp; bundles</a> (couples, family and mix-and-match sets at regular totals &mdash; bundle savings coming soon), and for larger group orders <a href="mailto:fogleunlimited@muse.ai?subject=Kingdom%20Marathon%20group%20order">email us</a> or call <a href="tel:+12146319007">214-631-9007</a> with the design, sizes and quantities so we can help you plan timing &mdash; made-to-order pieces need production time, so order ahead of your event date.</p>
             </div>
           </details>
           <details>
@@ -1532,7 +1530,6 @@ footer a{font-weight:700}
   <div class="bag-items" id="bagItems"></div>
   <div class="drawer-foot">
     <div class="tally-row"><span>Items in your bag</span><b id="bagItemCount">0</b></div>
-    <div id="bagTally"></div>
     <div class="subtotal"><span>Total</span><span id="bagSubtotal">$0.00</span></div>
     <p>Total tallies every piece, color, size and quantity above. Each piece links straight to its own page at the official store — add it to your Printify cart there with your color &amp; size, where the final price is confirmed. Secure checkout, printed &amp; shipped to order.</p>
     <a class="drawer-checkout disabled" id="drawerCheckout" href="https://kingdom-marathon-clothing.printify.me/" target="_blank" rel="noopener">Checkout at the store →</a>
@@ -1617,7 +1614,7 @@ footer a{font-weight:700}
       <h3>Products and made-to-order production</h3>
       <p>Our apparel and accessories are <b>printed and made to order</b> by Printify&rsquo;s production partners after you place an order. Product photos and mockups are representations; colors may vary slightly by screen and print process, and placement may vary within normal production tolerances. &ldquo;Coming soon&rdquo; previews are not yet for sale and may change before release.</p>
       <h3>Pricing</h3>
-      <p>Prices are shown in U.S. dollars. Live tees start at $29.99 and hoodies at $54.99; big sizes add $5 (3XL), $10 (4XL), or $15 (5XL) per piece. Shipping and any applicable taxes are calculated at checkout. Bundle and pack prices shown on this site are tallied in your bag here, and your <b>final total is confirmed at the official store checkout before you pay</b>. We may correct pricing or listing errors and may cancel and refund an order affected by an obvious error.</p>
+      <p>Prices are shown in U.S. dollars. Live tees start at $29.99 and hoodies at $54.99; big sizes add $5 (3XL), $10 (4XL), or $15 (5XL) per piece. Shipping and any applicable taxes are calculated at checkout. Set and bundle totals shown on this site are the regular prices of the pieces in the set added together; bundle discounts and promo codes are not currently offered. Your <b>final total is confirmed at the official store checkout before you pay</b>. We may correct pricing or listing errors and may cancel and refund an order affected by an obvious error.</p>
       <h3>Orders, changes, and cancellations</h3>
       <p>An order is accepted when checkout is completed and you receive an order confirmation. Because production begins soon after ordering, changes or cancellations are only possible if requested immediately and production has not started; we cannot guarantee them. We may refuse or cancel orders for suspected fraud, abuse, or errors, with a refund of amounts paid for cancelled items.</p>
       <h3>Shipping, returns, and refunds</h3>
@@ -2116,7 +2113,7 @@ var MEASURE = {
 var $ = function(id){ return document.getElementById(id); };
 var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 var state = { dept:"All", filter:"All", query:"", sort:"featured", idx:0, color:"White", size:"M",
-              ratings:{}, bag:[], discounts:[], turned:{}, face:"front", view:"front",
+              ratings:{}, bag:[], turned:{}, face:"front", view:"front",
               zoom:false, worn:false, detailOpen:false, seeAllOpen:false, seeAllDept:"All" };
 var lastFocus = null;
 
@@ -2870,18 +2867,10 @@ $("rateNums").addEventListener("click", function(e){
 /* ---------- bag ---------- */
 function bagQty(){ return state.bag.reduce(function(s,i){ return s + i.qty; }, 0); }
 function bagSubtotalRaw(){ return state.bag.reduce(function(s,i){ return s + i.qty * i.price; }, 0); }
-function bagSavings(){ return state.discounts.reduce(function(s,d){ return s + d.amount; }, 0); }
-function bagTotal(){ return Math.max(0, bagSubtotalRaw() - bagSavings()); }
+function bagTotal(){ return bagSubtotalRaw(); }
 function renderBag(){
   var q = bagQty();
-  if (!state.bag.length) state.discounts = [];
   [$("bagCount"), $("bagCount2"), $("bagCount3"), $("bagCount4")].forEach(function(el){ if (el) el.textContent = q; });
-  var tally = $("bagTally");
-  if (tally){
-    tally.innerHTML = state.discounts.map(function(d){
-      return '<div class="tally-row save"><span>' + d.label + ' savings</span><b>−' + money(d.amount) + "</b></div>";
-    }).join("");
-  }
   $("bagItemCount").textContent = q + (q === 1 ? " piece" : " pieces");
   var box = $("bagItems");
   if (!state.bag.length){
@@ -3145,69 +3134,68 @@ $("dropForm").addEventListener("submit", function(e){
 });
 if (!dropSignup()) setTimeout(openDropPop, 1100);
 
-/* ---------- deals & bundles ----------
-   Curated packs + mix-and-match, priced from the real catalog prices.
-   Savings are tallied in the bag; final total is confirmed at the store
-   checkout (deal prices must be loaded in Printify before public push). */
+/* ---------- sets & bundles ----------
+   Curated sets + mix-and-match at true regular totals (sum of piece
+   prices) — Printify Pop-Up supports no bundle pricing, promo codes or
+   tiered discounts yet, so nothing here promises a discount checkout
+   won't honor. Bundle savings coming soon via the waiting list. */
 function idxOfSlug(slug){
   for (var i = 0; i < CATALOG.length; i++) if (CATALOG[i].slug === slug) return i;
   return -1;
 }
 var PACKS = [
   { tag:"Couples set · Christmas / Valentine's", title:"KING + QUEEN Couples Set",
-    slugs:["king","queen"], deal:49.99,
+    slugs:["king","queen"],
     blurb:"His and hers, matched. The KING tee and the QUEEN tee together — the set that started the Kulture." },
   { tag:"Holiday pack · Christmas & New Year", title:"The Full Fit — Tee + Hoodie",
-    slugs:["sunday-swagg","jesus-since-day-one"], deal:74.99,
+    slugs:["sunday-swagg","jesus-since-day-one"],
     blurb:"Sunday Swagg tee under the JESUS Since Day One hoodie. Layer it for church, keep it on all week." },
   { tag:"Family set · Christmas & New Year", title:"Kingdom Family Set — 3 Tees",
-    slugs:["king","queen","god-did"], deal:74.99,
+    slugs:["king","queen","god-did"],
     blurb:"KING, QUEEN and GOD DID for the family photo. Kids pieces join the family set when they drop." }
 ];
-function packMath(pack){
-  var was = pack.slugs.reduce(function(s, slug){
+function packTotal(pack){
+  return pack.slugs.reduce(function(s, slug){
     return s + CATALOG[idxOfSlug(slug)].price;
   }, 0);
-  return { was: was, deal: pack.deal, save: Math.round((was - pack.deal) * 100) / 100 };
 }
-function addPackToBag(label, idxs, save, btn){
+function addPackToBag(label, idxs, btn){
   idxs.forEach(function(i){
     var p = CATALOG[i];
     addToBag(i, p.colors[0], sizesFor(p).indexOf("M") !== -1 ? "M" : sizesFor(p)[0]);
   });
-  if (save > 0) state.discounts.push({ label: label, amount: save });
   renderBag(); bumpBag();
   if (btn){
     btn.classList.add("added");
     var orig = btn.getAttribute("data-label") || btn.textContent;
     btn.setAttribute("data-label", orig);
-    btn.textContent = "✓ In your bag — total " + money(bagTotal()) + " (you save " + money(bagSavings()) + ")";
+    btn.textContent = "✓ In your bag — total " + money(bagTotal());
     setTimeout(function(){ btn.classList.remove("added"); btn.textContent = orig; }, 2600);
   }
   openDrawer();
 }
 function renderPacks(){
   $("packGrid").innerHTML = PACKS.map(function(pack, n){
-    var m = packMath(pack);
+    var total = packTotal(pack);
     return '<article class="pack"><span class="pack-tag">' + pack.tag + "</span>" +
       '<div class="pack-imgs">' + pack.slugs.map(function(slug){
         var p = CATALOG[idxOfSlug(slug)];
         return '<img src="' + productImg(p) + '" alt="' + p.title + '" loading="lazy">';
       }).join("") + "</div>" +
       "<h3>" + pack.title + "</h3><p>" + pack.blurb + "</p>" +
-      '<div class="pack-price"><b>' + money(m.deal) + "</b><s>" + money(m.was) + "</s>" +
-      '<span class="save">Save ' + money(m.save) + "</span></div>" +
-      '<button data-pack="' + n + '">Add the pack to bag — ' + money(m.deal) + "</button></article>";
+      '<div class="pack-price"><b>' + money(total) + "</b>" +
+      '<span class="soon">Regular total · bundle savings coming soon</span></div>' +
+      '<button data-pack="' + n + '">Add the set to bag — ' + money(total) + "</button></article>";
   }).join("");
 }
 $("packGrid").addEventListener("click", function(e){
   var b = e.target.closest("[data-pack]"); if (!b) return;
   var pack = PACKS[+b.getAttribute("data-pack")];
-  addPackToBag(pack.title, pack.slugs.map(idxOfSlug), packMath(pack).save, b);
+  addPackToBag(pack.title, pack.slugs.map(idxOfSlug), b);
 });
 function mixOptions(sel, allowNone, chosen){
   var live = CATALOG.map(function(p,i){ return i; }).filter(function(i){ return CATALOG[i].live; });
-  sel.innerHTML = (allowNone ? '<option value="-1">No third piece — save $10</option>' : "") +
+  sel.innerHTML = (allowNone ? '<option value="-1">No third piece</option>' : "") +
     live.map(function(i){
       var p = CATALOG[i];
       return '<option value="' + i + '"' + (i === chosen ? " selected" : "") + ">" +
@@ -3220,13 +3208,11 @@ function mixSelection(){
 }
 function renderMix(){
   var idxs = mixSelection();
-  var was = idxs.reduce(function(s,i){ return s + CATALOG[i].price; }, 0);
-  var save = idxs.length >= 3 ? 20 : 10;
-  $("mixWas").textContent = "Separately " + money(was);
-  $("mixNow").textContent = money(was - save);
-  $("mixSave").textContent = "You save " + money(save) + " — " +
-    (idxs.length >= 3 ? "3-piece bundle" : "2-piece bundle");
-  $("mixAdd").textContent = "Add my bundle to bag — " + money(was - save);
+  var total = idxs.reduce(function(s,i){ return s + CATALOG[i].price; }, 0);
+  $("mixWas").textContent = (idxs.length >= 3 ? "3-piece set" : "2-piece set") + " · regular total";
+  $("mixNow").textContent = money(total);
+  $("mixSave").textContent = "Bundle savings coming soon — waiting list gets them first";
+  $("mixAdd").textContent = "Add my set to bag — " + money(total);
 }
 function initMix(){
   mixOptions($("mixA"), false, idxOfSlug("kingdom-kulture"));
@@ -3239,7 +3225,7 @@ function initMix(){
 }
 $("mixAdd").addEventListener("click", function(){
   var idxs = mixSelection();
-  addPackToBag("Mix & match bundle", idxs, idxs.length >= 3 ? 20 : 10, this);
+  addPackToBag("Mix & match set", idxs, this);
 });
 
 
@@ -3318,7 +3304,7 @@ function openChat(){
     chatStarted = true;
     botSay("<p>Welcome to the Kingdom Marathon family. <b>It&rsquo;s not a sprint, it&rsquo;s a marathon</b> &mdash; and I&rsquo;m here to help you run it right.</p>" +
       "<p>I can <b>find a design</b> (&ldquo;show me the KING tee&rdquo;), <b>suggest pieces</b> by occasion or budget (&ldquo;gift for dad under $60&rdquo;), help with <b>sizes</b>, and answer <b>shipping, returns, tracking and payment</b> questions. What are we looking for?</p>",
-      ["Best sellers", "Help me pick a size", "Shipping &amp; delivery", "Returns", "Deals &amp; bundles", "Track my order"]);
+      ["Best sellers", "Help me pick a size", "Shipping &amp; delivery", "Returns", "Sets &amp; bundles", "Track my order"]);
   }
   setTimeout(function(){ $("chatInput").focus({ preventScroll:true }); }, 80);
 }
@@ -3471,7 +3457,7 @@ function answerChat(raw){
         "<p>Checkout opens this exact piece at our official Printify store, where you confirm color, size and shipping and pay securely.</p>" +
         '<div class="msg-actions"><a href="' + deepLink(p0) + '" target="_blank" rel="noopener">Checkout this piece &#8599;</a>' +
         '<button type="button" class="ghost" data-chat-act="bag">Open my bag</button></div>',
-      chips: ["Deals &amp; bundles", "Best sellers", "Shipping &amp; delivery"] };
+      chips: ["Sets &amp; bundles", "Best sellers", "Shipping &amp; delivery"] };
   }
 
   if (hasAny(q, ["track", "where is my", "where s my", "order status", "shipped yet", "delivery status"]))
@@ -3503,7 +3489,7 @@ function answerChat(raw){
     return { html: "<p>We carry real sizes: tees <b>XS&ndash;5XL</b>, hoodies <b>S&ndash;5XL</b>. Big sizes add <b>3XL +$5 &middot; 4XL +$10 &middot; 5XL +$15</b> per piece, shown on the size buttons before you add to bag.</p>" +
       "<p>Quick guide (laid-flat chest): <b>M 20&Prime; &middot; L 22&Prime; &middot; XL 24&Prime; &middot; 2XL 26&Prime; &middot; 3XL 28&Prime; &middot; 4XL 30&Prime; &middot; 5XL 32&Prime;</b> on tees. Between sizes? <b>Size up</b> &mdash; relaxed wears better, and because pieces are made to order, right the first time matters. Tell me your usual size and I&rsquo;ll sanity-check it.</p>" +
       '<div class="msg-actions"><button type="button" data-chat-act="size">Open the size guide</button></div>',
-      chips: ["Best sellers", "Show me hoodies", "Deals &amp; bundles"] };
+      chips: ["Best sellers", "Show me hoodies", "Sets &amp; bundles"] };
 
   if (hasAny(q, ["pay", "payment", "card", "visa", "mastercard", "apple pay", "google pay", "paypal", "secure", "safe to buy", "checkout safe"]))
     return { html: "<p>Checkout is <b>secure and encrypted</b> on our official store on Printify &mdash; major debit and credit cards are accepted, plus any other payment options shown at checkout. <b>We never see or store your card number</b> on this site.</p>" +
@@ -3513,10 +3499,10 @@ function answerChat(raw){
   if (hasAny(q, ["how do i order", "how to order", "how does ordering", "place an order", "checkout", "buy something", "purchase"]))
     return { html: "<p>Easy, three steps:</p><ul>" +
       "<li><b>1. Pick your piece</b> &mdash; tap any design to look closer, choose color and size.</li>" +
-      "<li><b>2. Add to bag</b> here to keep your picks and totals together (bundles tally their savings).</li>" +
+      "<li><b>2. Add to bag</b> here to keep your picks and totals together (sets tally at their regular totals).</li>" +
       "<li><b>3. Checkout</b> &mdash; each piece&rsquo;s checkout link opens that exact design at our official Printify store, where you confirm color/size, enter shipping, and pay securely. Printify prints it to order and ships it to you with tracking.</li></ul>" +
       "<p>Want me to find you a starting piece?</p>",
-      chips: ["Best sellers", "Gift ideas", "Deals &amp; bundles"] };
+      chips: ["Best sellers", "Gift ideas", "Sets &amp; bundles"] };
 
   if (hasAny(q, ["cancel", "change my order", "change order", "wrong address", "edit order"]))
     return { html: "<p>Contact us <b>as soon as possible</b> &mdash; if your piece hasn&rsquo;t entered production yet, we&rsquo;ll do our best to change or cancel it. Once printing starts, changes generally aren&rsquo;t possible because it&rsquo;s being made specifically for you.</p>" + HUMAN_HTML,
@@ -3534,17 +3520,18 @@ function answerChat(raw){
       chips: ["Track my order", "Returns", "Best sellers"] };
 
   if (hasAny(q, ["bulk", "group", "church order", "team", "reunion", "family set", "matching family", "wholesale", "event order", "many shirts"]))
-    return { html: "<p>Family, church, team and reunion orders are exactly what the marathon is about. Start with <b>mix &amp; match: save $10 on two pieces, $20 on three</b> &mdash; or the Kingdom Family Set below.</p>" +
+    return { html: "<p>Family, church, team and reunion orders are exactly what the marathon is about. Start with the <b>Kingdom Family Set (3 tees, $89.97)</b> or build a mix-and-match set &mdash; bundle savings are coming soon, so sets total the regular price of each piece for now.</p>" +
       "<p>For larger group orders, email us the design, sizes and quantities and your event date so we can plan production time (made-to-order needs a head start).</p>" +
-      '<div class="msg-actions"><button type="button" data-chat-act="deals">See deals &amp; bundles</button>' +
+      '<div class="msg-actions"><button type="button" data-chat-act="deals">See sets &amp; bundles</button>' +
       '<a class="ghost" href="mailto:fogleunlimited@muse.ai?subject=Kingdom%20Marathon%20group%20order">Email group order</a></div>',
       cards: slugsToCards(["king", "queen", "god-did"], size, color),
-      chips: ["Deals &amp; bundles", "Kids &amp; baby", "Talk to a human"] };
+      chips: ["Sets &amp; bundles", "Kids &amp; baby", "Talk to a human"] };
 
   if (hasAny(q, ["deal", "bundle", "discount", "sale", "coupon", "promo", "save", "offer", "couple", "king and queen", "king queen", "his and hers"]))
-    return { html: "<p>Don&rsquo;t buy one-offs. <b>Mix &amp; match saves $10 on any two live pieces and $20 on three</b>, and the packs go further &mdash; the <b>KING + QUEEN Couples Set is $49.99</b> (save $9.99) and the Full Fit tee + hoodie is $74.99. Savings tally in your bag; final total is confirmed at the store checkout.</p>" +
-      '<div class="msg-actions"><button type="button" data-chat-act="pack0">Add KING + QUEEN set to bag</button>' +
-      '<button type="button" class="ghost" data-chat-act="deals">All deals &amp; bundles</button></div>',
+    return { html: "<p>Straight talk: <b>bundle savings and promo codes aren&rsquo;t live yet</b> &mdash; they&rsquo;re coming, and the waiting list gets them first. For now every set totals its regular prices, exactly what checkout charges: <b>KING + QUEEN Couples Set $59.98</b>, Full Fit tee + hoodie <b>$84.98</b>, Kingdom Family Set (3 tees) <b>$89.97</b>.</p>" +
+      '<div class="msg-actions"><button type="button" data-chat-act="pack0">Add KING + QUEEN set to bag — $59.98</button>' +
+      '<button type="button" class="ghost" data-chat-act="deals">All sets &amp; bundles</button>' +
+      '<button type="button" class="ghost" data-chat-act="drop">Join the waiting list</button></div>',
       cards: slugsToCards(["king", "queen"], size, color),
       chips: ["Gift ideas", "Best sellers", "Shipping &amp; delivery"] };
 
@@ -3552,35 +3539,35 @@ function answerChat(raw){
     if (hasAny(q, ["dad", "father", "husband", "boyfriend", "for him"]))
       return { html: "<p>For him, I&rsquo;d run the <b>GOD DID</b> or <b>KING</b> tee &mdash; or step it up with the JESUS Since Day One hoodie. Order ahead: made-to-order production plus shipping typically runs about 1&ndash;2 weeks total.</p>",
         cards: slugsToCards(["god-dad", "king", "jesus-since-day-one"], size, color),
-        chips: ["Deals &amp; bundles", "Help me pick a size", "Shipping &amp; delivery"] };
+        chips: ["Sets &amp; bundles", "Help me pick a size", "Shipping &amp; delivery"] };
     else if (hasAny(q, ["mom", "mother", "wife", "girlfriend", "for her", "valentine"]))
-      return { html: "<p>For her: <b>QUEEN</b> is the one people ask about first, with Christian Baddie and Self Love right behind it. Couples move? The KING + QUEEN set saves $9.99. Order ahead &mdash; made-to-order typically runs about 1&ndash;2 weeks total.</p>",
+      return { html: "<p>For her: <b>QUEEN</b> is the one people ask about first, with Christian Baddie and Self Love right behind it. Couples move? The KING + QUEEN set runs $59.98 for both tees. Order ahead &mdash; made-to-order typically runs about 1&ndash;2 weeks total.</p>",
         cards: slugsToCards(["queen", "christian-baddie", "self-love"], size, color),
-        chips: ["Deals &amp; bundles", "Help me pick a size", "Shipping &amp; delivery"] };
+        chips: ["Sets &amp; bundles", "Help me pick a size", "Shipping &amp; delivery"] };
     else
       return { html: "<p>Gift lane: <b>Sunday Swagg</b> and <b>GOD DID</b> for almost anybody, <b>QUEEN</b> for her, <b>KING / GOD DID</b> for him, and the hoodie if you want the big reaction. Tell me who it&rsquo;s for and your budget and I&rsquo;ll narrow it down. Order ahead &mdash; made-to-order typically runs about 1&ndash;2 weeks total.</p>",
         cards: slugsToCards(["sunday-swagg", "god-did", "queen"], size, color),
-        chips: ["Gift for dad", "Gift for mom", "Deals &amp; bundles"] };
+        chips: ["Gift for dad", "Gift for mom", "Sets &amp; bundles"] };
 
   if (budget !== null || hasAny(q, ["cheap", "budget", "affordable", "under $", "price", "how much", "cost"]))
     if (budget !== null && budget < 29.99)
-      return { html: "<p>Our live pieces start at <b>$29.99</b> for tees &mdash; nothing live under $" + budget + " yet, and I won&rsquo;t pretend otherwise. The best value move is <b>mix &amp; match: two tees save $10</b>. Want to see the tees?</p>",
+      return { html: "<p>Our live pieces start at <b>$29.99</b> for tees &mdash; nothing live under $" + budget + " yet, and I won&rsquo;t pretend otherwise. Bundle savings are coming soon &mdash; join the waiting list and you&rsquo;ll get them first. Want to see the tees meanwhile?</p>",
         cards: slugsToCards(["kingdom-kulture", "faith-over-fear", "god-did"], size, color),
-        chips: ["Deals &amp; bundles", "Best sellers"] };
+        chips: ["Sets &amp; bundles", "Best sellers"] };
     else if (budget !== null && budget < 54.99)
       return { html: "<p>Under <b>$" + budget + "</b>, tees are your lane &mdash; <b>$29.99</b> each (big sizes 3XL&ndash;5XL add $5&ndash;$15). Here are strong starters:</p>",
         cards: slugsToCards(["sunday-swagg", "god-did", "kingdom-kulture"], size, color),
-        chips: ["Deals &amp; bundles", "Show me hoodies", "Gift ideas"] };
+        chips: ["Sets &amp; bundles", "Show me hoodies", "Gift ideas"] };
     else
-      return { html: "<p>Tees are <b>$29.99</b>, hoodies <b>$54.99</b> (3XL +$5 &middot; 4XL +$10 &middot; 5XL +$15), and bundles save $10&ndash;$20. " +
-          (budget ? "With <b>$" + budget + "</b> you can run a hoodie or a two-piece bundle &mdash; here&rsquo;s where I&rsquo;d start:" : "Here&rsquo;s where I&rsquo;d start:") + "</p>",
+      return { html: "<p>Tees are <b>$29.99</b>, hoodies <b>$54.99</b> (3XL +$5 &middot; 4XL +$10 &middot; 5XL +$15), and sets total their regular prices &mdash; bundle savings coming soon. " +
+          (budget ? "With <b>$" + budget + "</b> you can run a hoodie or a two-tee set &mdash; here&rsquo;s where I&rsquo;d start:" : "Here&rsquo;s where I&rsquo;d start:") + "</p>",
         cards: slugsToCards(["jesus-since-day-one", "sunday-swagg", "queen"], size, color),
-        chips: ["Deals &amp; bundles", "Best sellers", "Gift ideas"] };
+        chips: ["Sets &amp; bundles", "Best sellers", "Gift ideas"] };
 
   if (hasAny(q, ["kid", "baby", "toddler", "children", "onesie", "child"]))
     return { html: "<p>Kids and baby pieces are in <b>coming-soon preview</b> right now &mdash; Sunday Swagg kids tees, GOD DID and I&rsquo;m Blessed onesies, kids hoodies and more. They don&rsquo;t have prices or buy buttons until they&rsquo;re live, but you can preview them and join the drop list to hear first.</p>",
       cards: slugsToCards(["extra-kids-sunday", "extra-baby-goddid", "extra-kids-hoodie"], size, color),
-      chips: ["Coming soon", "Deals &amp; bundles", "Best sellers"] };
+      chips: ["Coming soon", "Sets &amp; bundles", "Best sellers"] };
 
   if (hasAny(q, ["accessor", "cap", "hat", "tote", "mug", "journal", "phone case", "socks", "beanie", "sticker", "bottle", "blanket"]))
     return { html: "<p>Accessories are in <b>coming-soon preview</b> &mdash; Kingdom Kings cap, Holy Spirit Dove tote, Jesus Paid mug, Power In Prayer journal and more. Preview them now; join the drop list and you&rsquo;ll hear the moment they go live.</p>",
@@ -3596,28 +3583,28 @@ function answerChat(raw){
   if (hasAny(q, ["women", "woman", "ladies", "female", "her "]))
     return { html: "<p>Women&rsquo;s lane: <b>QUEEN</b>, <b>Christian Baddie</b> and <b>Self Love</b> lead, and most of the collection is unisex XS&ndash;5XL so she can run any design. Fitted tees are in coming-soon preview.</p>",
       cards: slugsToCards(["queen", "christian-baddie", "self-love"], size, color),
-      chips: ["Deals &amp; bundles", "Help me pick a size", "Best sellers"] };
+      chips: ["Sets &amp; bundles", "Help me pick a size", "Best sellers"] };
 
   if (hasAny(q, [" men", " man", "mens", "male", "him "]))
     return { html: "<p>Men&rsquo;s lane: <b>KING</b>, <b>Kingdom Kings</b> and <b>God Dad</b> lead, most of the collection is unisex XS&ndash;5XL, and the hoodies carry the cold months.</p>",
       cards: slugsToCards(["king", "kingdom-kings", "god-dad"], size, color),
-      chips: ["Show me hoodies", "Deals &amp; bundles", "Best sellers"] };
+      chips: ["Show me hoodies", "Sets &amp; bundles", "Best sellers"] };
 
   if (hasAny(q, ["hoodie", "hoodies", "sweatshirt", "crewneck", "long sleeve", "layer"]))
     return { html: "<p>Four live hoodies at <b>$54.99</b> (S&ndash;5XL), printed to order. JESUS Since Day One is the most wanted; here&rsquo;s the lineup" +
         (color ? " &mdash; I&rsquo;ve noted <b>" + color + "</b> where it&rsquo;s offered" : "") + ":</p>",
       cards: slugsToCards(["jesus-since-day-one", "son-of-god", "remember-me"], size, color),
-      chips: ["Best sellers", "Deals &amp; bundles", "Help me pick a size"] };
+      chips: ["Best sellers", "Sets &amp; bundles", "Help me pick a size"] };
 
   if (hasAny(q, ["church", "sunday", "worship", "praise", "prayer", "bible", "ministry", "faith"]))
     return { html: "<p>Church-ready: <b>Sunday Swagg</b> for Sunday morning, <b>Just Keep Praising God</b> and <b>Power In Prayer</b> for the week. Faith you can wear &mdash; the Kingdom is the Kulture.</p>",
       cards: slugsToCards(["sunday-swagg", "just-keep-praising", "power-in-prayer"], size, color),
-      chips: ["Best sellers", "Gift ideas", "Deals &amp; bundles"] };
+      chips: ["Best sellers", "Gift ideas", "Sets &amp; bundles"] };
 
   if (hasAny(q, ["best seller", "most wanted", "popular", "recommend", "suggest", "what should i", "starting", "first piece", " top "]))
     return { html: "<p>The pieces people ask about first &mdash; <b>Sunday Swagg</b>, <b>GOD DID</b>, the <b>JESUS Since Day One hoodie</b> and <b>QUEEN</b>. Tap View to turn them around and pick color and size, or add straight to your bag.</p>",
       cards: slugsToCards(MOST_WANTED, size, color),
-      chips: ["Gift ideas", "Deals &amp; bundles", "Help me pick a size"] };
+      chips: ["Gift ideas", "Sets &amp; bundles", "Help me pick a size"] };
 
   if (hasAny(q, ["mission", "about you", "who are you", "story", "why kingdom", "marathon mean", "kulture"]))
     return { html: "<p><b>The Kingdom is the Kulture.</b> Kingdom Marathon Clothing is faith you can wear &mdash; designs that carry the message into the street, the gym, the family photo and Sunday morning. It&rsquo;s not a sprint, it&rsquo;s a marathon: we&rsquo;re building for the long run, piece by piece, family by family. Welcome to the family.</p>",
@@ -3657,7 +3644,7 @@ function answerChat(raw){
     var names = matches.map(function(i){ return CATALOG[i].title; }).join(", ");
     return { html: "<p>Found it &mdash; <b>" + names + "</b>. Tap View to turn it around and pick your color and size, add it straight to your bag, or jump to checkout at the official store.</p>",
       cards: matches.map(function(i){ return { i:i, size:size, color:color }; }),
-      chips: ["Deals &amp; bundles", "Help me pick a size", "Shipping &amp; delivery"] };
+      chips: ["Sets &amp; bundles", "Help me pick a size", "Shipping &amp; delivery"] };
   }
 
   return { html: "<p>I want to get you the right answer, and I didn&rsquo;t quite catch that one. Try a design name (&ldquo;GOD DID&rdquo;, &ldquo;QUEEN&rdquo;), a lane (&ldquo;hoodies&rdquo;, &ldquo;kids&rdquo;, &ldquo;gift for mom&rdquo;), a budget (&ldquo;under $60&rdquo;), or a question about sizes, shipping, tracking or returns &mdash; or tap below and a human will take it from here.</p>" + HUMAN_HTML,
@@ -3701,7 +3688,7 @@ $("chatMsgs").addEventListener("click", function(e){
       bagQty() + (bagQty() === 1 ? " piece" : " pieces") + ".</p>" +
       '<div class="msg-actions"><a href="' + deepLink(p) + '" target="_blank" rel="noopener">Checkout this piece &#8599;</a>' +
       '<button type="button" class="ghost" data-chat-act="bag">Open my bag</button></div>',
-      ["Deals &amp; bundles", "Best sellers", "Shipping &amp; delivery"]);
+      ["Sets &amp; bundles", "Best sellers", "Shipping &amp; delivery"]);
     return;
   }
   var act = e.target.closest("[data-chat-act]");
@@ -3713,7 +3700,7 @@ $("chatMsgs").addEventListener("click", function(e){
   else if (a === "pack0"){
     closeChat();
     var pack = PACKS[0];
-    addPackToBag(pack.title, pack.slugs.map(idxOfSlug), packMath(pack).save, null);
+    addPackToBag(pack.title, pack.slugs.map(idxOfSlug), null);
   }
   else if (a.indexOf("legal-") === 0){ openLegal(a.slice(6)); }
   else if (a === "size" || a === "faq" || a === "deals"){
