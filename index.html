@@ -593,6 +593,48 @@ footer a{font-weight:700}
 .mix-add.added{background:#1d6b3c}
 .deals-note{margin-top:14px;color:var(--faint);font-size:12.5px;font-weight:600;line-height:1.55}
 .deals-note button{background:none;border:0;padding:0;font:inherit;font-weight:900;color:var(--ink);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.pack-price .was{color:var(--faint);font-weight:700;font-size:15px;text-decoration:line-through}
+.pack-price .save{background:#e7f2e9;color:#1d6b3c;border-radius:999px;padding:5px 11px;
+  font-size:12px;font-weight:900}
+.pack .pack-order{margin-top:16px;min-height:52px;border-radius:999px;background:var(--ink);
+  color:#fff;font-weight:900;font-size:14.5px;width:100%;display:flex;align-items:center;
+  justify-content:center;text-decoration:none;padding:0 18px;text-align:center}
+.pack .pack-order:hover{background:#000}
+.fam-picker{margin-top:14px}
+.fam-picker .fam-label{font-size:11px;font-weight:800;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--muted);margin-bottom:9px}
+.fam-picker .fam-label output{color:var(--ink);letter-spacing:.02em;text-transform:none;font-size:13.5px}
+.fam-nums{display:flex;gap:7px;flex-wrap:wrap}
+.fam-nums button{width:46px;height:48px;border-radius:14px;border:1px solid var(--line);
+  background:var(--bg);color:var(--ink);font-weight:900;font-size:15px;padding:0;margin:0}
+.fam-nums button:hover{border-color:var(--ink)}
+.fam-nums button[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.fam-note{margin-top:10px;color:var(--muted);font-size:12.5px;font-weight:600;line-height:1.55}
+.order-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#333330;
+  border:1px solid #333330;border-radius:26px;overflow:hidden;margin-top:28px}
+.order-steps>div{background:var(--ink);color:#f5f3ec;padding:22px 22px 20px}
+.order-steps .sn{font-size:12px;font-weight:900;letter-spacing:.2em;color:#e8c87a}
+.order-steps h3{margin:10px 0 7px;font-size:17.5px;font-weight:900;line-height:1.25}
+.order-steps p{margin:0;color:#c9c6ba;font-size:13.5px;line-height:1.6;font-weight:600}
+.order-steps a{color:#e8c87a;font-weight:900;text-decoration:underline;text-underline-offset:3px}
+.order-steps b{color:#fff}
+.mix-total .mt-save{color:#1d6b3c}
+.mix-add{display:flex;align-items:center;justify-content:center;text-decoration:none;padding:0 18px}
+.deals-note a{color:var(--ink);font-weight:900;text-decoration:underline;
+  text-decoration-color:var(--gold);text-underline-offset:3px}
+.bundle-price .was{display:block;font-size:14px;font-weight:700;color:var(--faint);
+  text-decoration:line-through;letter-spacing:0;text-transform:none;margin-top:2px}
+.bundle-price .save{display:block;font-size:11.5px;font-weight:900;letter-spacing:.08em;
+  text-transform:uppercase;color:#1d6b3c;margin-top:3px}
+.bundle-actions a.bundle-add{display:inline-flex;align-items:center;justify-content:center;
+  min-height:50px;border-radius:999px;font-weight:900;font-size:14px;padding:0 20px;
+  text-decoration:none;text-align:center}
+.tally-row.save b{color:#1d6b3c}
+.drawer-bundle{display:flex;align-items:center;justify-content:center;min-height:54px;
+  border-radius:999px;background:var(--gold-soft);border:1.5px solid #cfc39a;color:#141412;
+  font-weight:900;font-size:14.5px;text-decoration:none;margin-bottom:10px;padding:0 16px;text-align:center}
+.drawer-bundle[hidden]{display:none}
+@media (max-width:760px){.order-steps{grid-template-columns:1fr}}
 
 /* ---------- qr app instructions ---------- */
 .qr-card>img{width:min(300px,72vw);border-radius:24px;padding:0;background:transparent}
@@ -927,7 +969,7 @@ footer a{font-weight:700}
 </head>
 <body>
 <a class="skip-link" href="#browse">Skip to the collection</a>
-<div class="announce">It&rsquo;s not a sprint, it&rsquo;s a <b>marathon</b> &middot; 31 designs live &middot; Sizes XS&ndash;5XL &middot; Secure checkout &amp; fulfillment via Printify &middot; <a href="#faq">Questions? Start with the FAQ</a></div>
+<div class="announce">It&rsquo;s not a sprint, it&rsquo;s a <b>marathon</b> &middot; 31 designs live &middot; Sizes XS&ndash;5XL &middot; <b>Bundle savings live:</b> any 2 save $10, any 3 save $20 &middot; <a href="#deals">Shop sets &amp; bundles</a></div>
 
 <header class="top">
   <div class="wrap top-in">
@@ -973,6 +1015,7 @@ footer a{font-weight:700}
       <span>Hoodies <b>$54.99</b></span>
       <span>Sizes <b>XS–5XL</b></span>
       <span>Big sizes <b>3XL +$5 · 4XL +$10 · 5XL +$15</b></span>
+      <span>Bundles <b>any 2 save $10 · any 3 save $20</b></span>
       <span>Men · Women · Children · Accessories</span>
       <span><b>32</b> previews coming soon</span>
     </div>
@@ -1049,7 +1092,7 @@ footer a{font-weight:700}
     <div class="deals-head">
       <div>
         <h2>Sets &amp; bundles</h2>
-        <p>Dress the whole family: couples, full fits and family sets at their regular totals. <b>Bundle savings are coming soon</b> — join the waiting list to get them first. Christmas and New Year sets are up now.</p>
+        <p>Dress the whole family and save doing it: couples, full fits and family sets with <b>real bundle pricing</b> — any 2 pieces save $10, any 3 save $20. Christmas and New Year sets are up now.</p>
       </div>
       <div class="season-chips" aria-label="Holiday packs">
         <span class="on"><b>●</b> Christmas &amp; New Year — now</span>
@@ -1057,10 +1100,18 @@ footer a{font-weight:700}
         <span>Black Friday — in season</span>
       </div>
     </div>
+    <div class="order-steps" aria-label="How bundle ordering works">
+      <div><span class="sn">STEP 1</span><h3>Tap “Order bundle”</h3>
+        <p>Fill out the short <a href="https://docs.google.com/forms/d/e/1FAIpQLSevCdwkVA-7ruSebQtTRlbcyUG-F0almxsNhkPdLb-e0C53Qw/viewform" target="_blank" rel="noopener">bundle order form</a> — your set, designs, colors, sizes and shipping address.</p></div>
+      <div><span class="sn">STEP 2</span><h3>Pay on CashApp</h3>
+        <p>Send your bundle total to <a href="https://cash.app/$AnzioFogle" target="_blank" rel="noopener"><b>$AnzioFogle</b></a> with your <b>full name in the note</b> so we match your payment to your form.</p></div>
+      <div><span class="sn">STEP 3</span><h3>We confirm, then print</h3>
+        <p>We confirm your order by <b>text or email before printing</b> — nothing goes to production until you&rsquo;ve heard from us.</p></div>
+    </div>
     <div class="pack-grid" id="packGrid"></div>
     <div class="mixbox">
       <h3>Mix &amp; match — build your own bundle</h3>
-      <p>Pick any two or three live pieces and build your own set — any design, any department. Your set totals the <b>regular price of each piece</b>, exactly what checkout charges; bundle savings are coming soon. Colors and sizes get picked piece by piece at checkout.</p>
+      <p>Pick any two or three live pieces and build your own set — any design, any department. <b>Any 2 save $10, any 3 save $20</b>, taken off right here. Put your designs, colors and sizes on the order form.</p>
       <div class="mix-row">
         <div><label for="mixA">First piece</label><select id="mixA"></select></div>
         <div><label for="mixB">Second piece</label><select id="mixB"></select></div>
@@ -1071,15 +1122,15 @@ footer a{font-weight:700}
           <div class="mt-save" id="mixSave"></div>
         </div>
       </div>
-      <button class="mix-add" id="mixAdd">Add my bundle to bag</button>
+      <a class="mix-add" id="mixAdd" href="https://docs.google.com/forms/d/e/1FAIpQLSevCdwkVA-7ruSebQtTRlbcyUG-F0almxsNhkPdLb-e0C53Qw/viewform" target="_blank" rel="noopener">Order bundle</a>
     </div>
-    <p class="deals-note">Set prices above are the regular totals of the pieces in each set — the same prices checkout charges, piece by piece at the official store, where your final total is confirmed before you pay. Bundle discounts and promo codes aren&rsquo;t live yet; <button type="button" data-drop-open>join the waiting list</button> to get them first. Big sizes (3XL +$5 · 4XL +$10 · 5XL +$15) add per piece.</p>
+    <p class="deals-note">Bundle prices are honored through the <a href="https://docs.google.com/forms/d/e/1FAIpQLSevCdwkVA-7ruSebQtTRlbcyUG-F0almxsNhkPdLb-e0C53Qw/viewform" target="_blank" rel="noopener">bundle order form</a> + CashApp payment to <a href="https://cash.app/$AnzioFogle" target="_blank" rel="noopener">$AnzioFogle</a> (full name in the note) — we confirm your order and final total by text or email before printing. Big sizes (3XL +$5 · 4XL +$10 · 5XL +$15) add per piece. Single pieces still check out securely at the official Printify store.</p>
   </section>
 
   <!-- ======= trust ======= -->
   <section class="trust wrap" aria-label="Shipping, returns and secure checkout">
     <h2>Made to order,<br>handled right</h2>
-    <p>Every piece is printed when you order it — no warehouse, no leftovers. Production, shipping and order support run through Printify, the same store where you check out.</p>
+    <p>Every piece is printed when you order it — no warehouse, no leftovers. Single pieces check out at our official Printify store; bundles are ordered on the bundle form, paid on CashApp, and confirmed by us before printing.</p>
     <div class="trust-grid">
       <div>
         <span class="tn">01 — SHIPPING</span>
@@ -1100,7 +1151,7 @@ footer a{font-weight:700}
     <div class="trust-badges" aria-label="Store assurances">
       <div class="trust-badge">
         <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#a87f24" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
-        <div><b>Secure checkout via Printify</b><span>Payment is processed on the official Printify store &mdash; never on this page.</span></div>
+        <div><b>Secure checkout via Printify</b><span>Single pieces pay on the official Printify store. Bundles pay on CashApp to $AnzioFogle after the order form.</span></div>
       </div>
       <div class="trust-badge">
         <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#a87f24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
@@ -1193,19 +1244,29 @@ footer a{font-weight:700}
           <details>
             <summary>What payment methods do you accept? Is checkout secure?</summary>
             <div class="faq-a">
-              <p>Payment happens on the <a href="https://kingdom-marathon-clothing.printify.me/" target="_blank" rel="noopener">official Kingdom Marathon store on Printify</a> over a secure, encrypted checkout. Major debit and credit cards are accepted, along with any additional payment options shown at checkout. <b>We never see or store your card number</b> on this site.</p>
+              <p>Single pieces: payment happens on the <a href="https://kingdom-marathon-clothing.printify.me/" target="_blank" rel="noopener">official Kingdom Marathon store on Printify</a> over a secure, encrypted checkout. Major debit and credit cards are accepted, along with any additional payment options shown at checkout. <b>We never see or store your card number</b> on this site.</p>
+              <p>Bundles: order on the <a href="https://docs.google.com/forms/d/e/1FAIpQLSevCdwkVA-7ruSebQtTRlbcyUG-F0almxsNhkPdLb-e0C53Qw/viewform" target="_blank" rel="noopener">bundle order form</a>, then send your bundle total on CashApp to <a href="https://cash.app/$AnzioFogle" target="_blank" rel="noopener"><b>$AnzioFogle</b></a> with your full name in the note. We confirm your order by text or email before printing.</p>
             </div>
           </details>
           <details>
-            <summary>Do bundle and set prices apply at checkout?</summary>
+            <summary>How do bundle prices and ordering work?</summary>
             <div class="faq-a">
-              <p>Straight talk: <b>bundle discounts and promo codes aren&rsquo;t live yet</b> &mdash; our store platform doesn&rsquo;t support them today, so we don&rsquo;t promise them here. Every set on this page is priced at the <b>regular total of its pieces</b> (KING + QUEEN $59.98, Full Fit $84.98, Family Set $89.97), the same prices checkout charges, with your <b>final total confirmed before you pay</b>. Bundle savings are coming &mdash; join the waiting list on the drop list to get them first. Big-size pricing (3XL +$5 &middot; 4XL +$10 &middot; 5XL +$15) adds per piece.</p>
+              <p>Bundle savings are live &mdash; here&rsquo;s the full board:</p>
+              <p><b>KING + QUEEN Couples Set $49.99</b> (save $9.99) &middot; <b>Full Fit Tee + Hoodie $74.99</b> (save $9.99) &middot; <b>Kingdom Family Set: 3 tees $74.99</b>, each additional tee +$19.99, each additional hoodie +$39.99 &middot; <b>Mix &amp; Match: any 2 pieces save $10, any 3 save $20.</b> Big sizes (3XL +$5 &middot; 4XL +$10 &middot; 5XL +$15) add per piece.</p>
+              <p>Ordering is three steps: <b>1)</b> tap <b>Order bundle</b> and fill out the <a href="https://docs.google.com/forms/d/e/1FAIpQLSevCdwkVA-7ruSebQtTRlbcyUG-F0almxsNhkPdLb-e0C53Qw/viewform" target="_blank" rel="noopener">bundle order form</a> with your set, designs, colors, sizes and shipping address; <b>2)</b> send your bundle total on CashApp to <a href="https://cash.app/$AnzioFogle" target="_blank" rel="noopener"><b>$AnzioFogle</b></a> with your <b>full name in the note</b>; <b>3)</b> we confirm your order by text or email <b>before printing</b>. Single pieces still check out at the official Printify store.</p>
+            </div>
+          </details>
+          <details>
+            <summary>How does pricing work for a family of 4&ndash;8 people?</summary>
+            <div class="faq-a">
+              <p>Simple: the <b>Kingdom Family Set starts at 3 tees for $74.99</b>, and <b>every additional family member&rsquo;s tee is +$19.99</b> (regular $29.99). All-tee totals: <b>3 people $74.99 &middot; 4 people $94.98 &middot; 5 people $114.97 &middot; 6 people $134.96 &middot; 7 people $154.95 &middot; 8 people $174.94</b>. Want hoodies in the mix? Each additional hoodie is <b>+$39.99</b> (regular $54.99). Big sizes add per piece (3XL +$5 &middot; 4XL +$10 &middot; 5XL +$15).</p>
+              <p>Use the family-size picker in <a href="#deals">Sets &amp; bundles</a> to see your total live, then tap <b>Order bundle</b>, list everybody&rsquo;s design, color and size on the <a href="https://docs.google.com/forms/d/e/1FAIpQLSevCdwkVA-7ruSebQtTRlbcyUG-F0almxsNhkPdLb-e0C53Qw/viewform" target="_blank" rel="noopener">order form</a>, and send the total on CashApp to <a href="https://cash.app/$AnzioFogle" target="_blank" rel="noopener"><b>$AnzioFogle</b></a> with your full name in the note. We confirm by text or email before printing.</p>
             </div>
           </details>
           <details>
             <summary>Can I order for my family, church, team or event?</summary>
             <div class="faq-a">
-              <p>Yes &mdash; family sets, couples sets, church groups, reunions and team orders are exactly what the marathon is about. Start with the <a href="#deals">sets &amp; bundles</a> (couples, family and mix-and-match sets at regular totals &mdash; bundle savings coming soon), and for larger group orders <a href="mailto:fogleunlimited@muse.ai?subject=Kingdom%20Marathon%20group%20order">email us</a> or call <a href="tel:+12146319007">214-631-9007</a> with the design, sizes and quantities so we can help you plan timing &mdash; made-to-order pieces need production time, so order ahead of your event date.</p>
+              <p>Yes &mdash; family sets, couples sets, church groups, reunions and team orders are exactly what the marathon is about. Families of 3&ndash;8 run on the <a href="#deals">Kingdom Family Set</a> ($74.99 for 3 tees, +$19.99 per additional tee, +$39.99 per additional hoodie) ordered through the <a href="https://docs.google.com/forms/d/e/1FAIpQLSevCdwkVA-7ruSebQtTRlbcyUG-F0almxsNhkPdLb-e0C53Qw/viewform" target="_blank" rel="noopener">bundle form</a> + CashApp. For larger group orders (9+ people, church, team, reunion) <a href="mailto:fogleunlimited@muse.ai?subject=Kingdom%20Marathon%20group%20order">email us</a> or call <a href="tel:+12146319007">214-631-9007</a> with the design, sizes and quantities so we can help you plan timing &mdash; made-to-order pieces need production time, so order ahead of your event date.</p>
             </div>
           </details>
           <details>
@@ -1530,8 +1591,11 @@ footer a{font-weight:700}
   <div class="bag-items" id="bagItems"></div>
   <div class="drawer-foot">
     <div class="tally-row"><span>Items in your bag</span><b id="bagItemCount">0</b></div>
+    <div class="tally-row" id="bagRegularRow" hidden><span>Regular total</span><b id="bagRegular">$0.00</b></div>
+    <div class="tally-row save" id="bagSaveRow" hidden><span>Bundle savings (any 2 save $10 · any 3 save $20)</span><b id="bagSave">−$0.00</b></div>
     <div class="subtotal"><span>Total</span><span id="bagSubtotal">$0.00</span></div>
-    <p>Total tallies every piece, color, size and quantity above. Each piece links straight to its own page at the official store — add it to your Printify cart there with your color &amp; size, where the final price is confirmed. Secure checkout, printed &amp; shipped to order.</p>
+    <a class="drawer-bundle" id="drawerBundle" href="https://docs.google.com/forms/d/e/1FAIpQLSevCdwkVA-7ruSebQtTRlbcyUG-F0almxsNhkPdLb-e0C53Qw/viewform" target="_blank" rel="noopener" hidden>Order bundle — pay $AnzioFogle on CashApp</a>
+    <p>Single pieces check out piece by piece at the official Printify store, where the final price is confirmed. Bagging 2 or more? Your bundle savings show above — lock them in through the bundle order form and CashApp payment to <b>$AnzioFogle</b> (full name in the note); we confirm by text or email before printing.</p>
     <a class="drawer-checkout disabled" id="drawerCheckout" href="https://kingdom-marathon-clothing.printify.me/" target="_blank" rel="noopener">Checkout at the store →</a>
     <p class="drawer-contact">Questions before you pay? <a href="tel:+12146319007">Call 214-631-9007</a> · <a href="sms:+12146319007">Text us</a> · <a href="mailto:fogleunlimited@muse.ai">fogleunlimited@muse.ai</a></p>
   </div>
@@ -1566,6 +1630,7 @@ footer a{font-weight:700}
       <h3>Information we collect</h3>
       <ul>
         <li><b>Order information:</b> when you check out on our Printify store, Printify and its payment processors collect your name, shipping and billing address, email, phone number (if provided), order details, and payment information. We receive the order details needed to support your purchase (such as items ordered, shipping name/address, and contact email). <b>We never receive or store your full card number.</b></li>
+        <li><b>Bundle order information:</b> when you order a set or bundle, our bundle order form (hosted by Google Forms) collects your name, shipping address, phone number, email address, the bundle and pieces you chose (designs, colors, sizes), and the CashApp name you paid from, so we can confirm and fulfill your order. Bundle payment itself is made through CashApp under CashApp&rsquo;s own terms and privacy policy; we receive the payment details CashApp shows us (such as your $cashtag, name, amount, and note).</li>
         <li><b>Information you send us:</b> your name, email address, and message when you email, call, text, message us on social media, or join our drop list / waiting list.</li>
         <li><b>Device and browsing information:</b> basic technical information such as browser type, device type, pages viewed, and referring links, collected through cookies and similar technologies described in our Cookie Policy. Your shopping bag on this site is kept in your browser session so the site can tally your picks.</li>
       </ul>
@@ -1610,13 +1675,13 @@ footer a{font-weight:700}
     <article class="legal-body" data-legal-body="terms" hidden>
       <div class="updated">Terms of Service &middot; Last updated December 18, 2026</div>
       <h3>Agreement</h3>
-      <p>By browsing this site or ordering from Kingdom Marathon Clothing (HE THE BEST MINISTRIES, Dallas, Texas), you agree to these Terms of Service and to the policies linked here. Checkout, payment, production, and fulfillment are provided through Printify, and your purchase is also subject to Printify&rsquo;s applicable terms presented at checkout.</p>
+      <p>By browsing this site or ordering from Kingdom Marathon Clothing (HE THE BEST MINISTRIES, Dallas, Texas), you agree to these Terms of Service and to the policies linked here. Single-piece checkout, payment, production, and fulfillment are provided through Printify, and those purchases are also subject to Printify&rsquo;s applicable terms presented at checkout. Bundle orders are placed through our bundle order form, paid via CashApp, confirmed by us before printing, and produced and fulfilled to order.</p>
       <h3>Products and made-to-order production</h3>
       <p>Our apparel and accessories are <b>printed and made to order</b> by Printify&rsquo;s production partners after you place an order. Product photos and mockups are representations; colors may vary slightly by screen and print process, and placement may vary within normal production tolerances. &ldquo;Coming soon&rdquo; previews are not yet for sale and may change before release.</p>
       <h3>Pricing</h3>
-      <p>Prices are shown in U.S. dollars. Live tees start at $29.99 and hoodies at $54.99; big sizes add $5 (3XL), $10 (4XL), or $15 (5XL) per piece. Shipping and any applicable taxes are calculated at checkout. Set and bundle totals shown on this site are the regular prices of the pieces in the set added together; bundle discounts and promo codes are not currently offered. Your <b>final total is confirmed at the official store checkout before you pay</b>. We may correct pricing or listing errors and may cancel and refund an order affected by an obvious error.</p>
+      <p>Prices are shown in U.S. dollars. Live tees start at $29.99 and hoodies at $54.99; big sizes add $5 (3XL), $10 (4XL), or $15 (5XL) per piece. Shipping and any applicable taxes are calculated at checkout for single-piece orders. Bundle pricing: KING + QUEEN Couples Set $49.99; Full Fit Tee + Hoodie $74.99; Kingdom Family Set $74.99 for 3 tees, each additional tee +$19.99 and each additional hoodie +$39.99; Mix &amp; Match any 2 pieces save $10 and any 3 save $20 (big-size additions apply per piece). Bundles are ordered through our bundle order form and paid via CashApp to $AnzioFogle; your <b>final bundle total is confirmed with you by text or email before printing</b>, and for single pieces your <b>final total is confirmed at the official store checkout before you pay</b>. We may correct pricing or listing errors and may cancel and refund an order affected by an obvious error.</p>
       <h3>Orders, changes, and cancellations</h3>
-      <p>An order is accepted when checkout is completed and you receive an order confirmation. Because production begins soon after ordering, changes or cancellations are only possible if requested immediately and production has not started; we cannot guarantee them. We may refuse or cancel orders for suspected fraud, abuse, or errors, with a refund of amounts paid for cancelled items.</p>
+      <p>For single pieces, an order is accepted when checkout is completed and you receive an order confirmation. For bundles, an order is accepted when we confirm it with you by text or email after receiving your bundle order form and matching CashApp payment; if we cannot confirm or fulfill a bundle order, amounts paid for it will be refunded. Because production begins soon after ordering, changes or cancellations are only possible if requested immediately and production has not started; we cannot guarantee them. We may refuse or cancel orders for suspected fraud, abuse, or errors, with a refund of amounts paid for cancelled items.</p>
       <h3>Shipping, returns, and refunds</h3>
       <p>See our <button type="button" class="inline-link" data-legal="shipping" style="background:none;border:0;padding:0;font:inherit;cursor:pointer">Shipping Policy</button> and <button type="button" class="inline-link" data-legal="returns" style="background:none;border:0;padding:0;font:inherit;cursor:pointer">Returns &amp; Refunds Policy</button>. In short: pieces are made to order; damaged, defective, or misprinted items reported within 30 days of delivery with a photo are reprinted or refunded; returns for wrong size ordered or change of mind are generally not accepted.</p>
       <h3>Intellectual property</h3>
@@ -1789,6 +1854,11 @@ footer a{font-weight:700}
 "use strict";
 document.getElementById("copyrightYear").textContent = new Date().getFullYear();
 var STORE = "https://kingdom-marathon-clothing.printify.me/";
+/* Bundle orders: Google Form + CashApp (owner confirms payment and the
+   order by text/email before printing). Single items stay on Printify. */
+var BUNDLE_FORM = "https://docs.google.com/forms/d/e/1FAIpQLSevCdwkVA-7ruSebQtTRlbcyUG-F0almxsNhkPdLb-e0C53Qw/viewform";
+var CASHAPP = "https://cash.app/$AnzioFogle";
+var CASHTAG = "$AnzioFogle";
 /* Per-product deep links at the Printify store — every one verified live
    (page title + price checked against this catalog). 31 deep links, 0 fallbacks. */
 var DEEP = {
@@ -2476,7 +2546,8 @@ function renderPairs(p){
   }).join("");
 }
 /* Complete the fit: pair the open piece with the opposite garment
-   (tee + hoodie). Combined price is the plain sum — no invented discount. */
+   (tee + hoodie) at the Full Fit bundle price — $74.99, save $9.99,
+   big-size additions per piece. Ordered via bundle form + CashApp. */
 var HOODIES = ["jesus-since-day-one", "remember-me", "son-of-god", "authentic-graffiti"];
 var BUNDLE_TEE = { "jesus-since-day-one":"sunday-swagg", "remember-me":"jesus-paid",
   "son-of-god":"king", "authentic-graffiti":"kingdom-kulture" };
@@ -2497,7 +2568,8 @@ function renderBundle(p){
   box.style.display = "";
   var q = CATALOG[j];
   var qSize = sizesFor(q).indexOf(state.size) !== -1 ? state.size : "M";
-  var total = priceFor(p, state.size) + priceFor(q, qSize);
+  var regular = priceFor(p, state.size) + priceFor(q, qSize);
+  var total = 74.99 + sizeUpcharge(state.size) + sizeUpcharge(qSize);
   box.innerHTML =
     '<div class="bundle-main"><div class="bundle-imgs">' +
       '<img src="' + productImg(p, state.color) + '" alt="">' +
@@ -2505,13 +2577,13 @@ function renderBundle(p){
       '<div><div class="bundle-t">' + p.title + ' <span class="bundle-plus">+</span> ' + q.title + "</div>" +
       '<div class="bundle-sub">The full fit — ' + p.type.toLowerCase() + " (" + state.color + ", " + state.size + ") and " +
         q.type.toLowerCase() + " (" + q.colors[0] + ", " + qSize + ") together" +
-        (sizeUpcharge(state.size) ? ", big-size pricing included" : "") +
-        ". Change either at checkout.</div></div>" +
-      '<div class="bundle-price"><b>' + money(total) + "</b><span>Both pieces</span></div></div>" +
+        (sizeUpcharge(state.size) || sizeUpcharge(qSize) ? ", big-size pricing included" : "") +
+        ". Bundle order: form + CashApp to " + CASHTAG + ", confirmed before printing.</div></div>" +
+      '<div class="bundle-price"><b>' + money(total) + '</b><span class="was">' + money(regular) +
+        '</span><span class="save">Save ' + money(regular - total) + "</span></div></div>" +
     '<div class="bundle-actions">' +
-      '<button class="bundle-add" id="bundleAdd">Add both to bag — ' + money(total) + "</button>" +
+      '<a class="bundle-add" href="' + BUNDLE_FORM + '" target="_blank" rel="noopener">Order bundle — ' + money(total) + "</a>" +
       '<button class="bundle-view" data-pair="' + j + '">View the ' + q.type.toLowerCase() + "</button></div>";
-  $("bundleAdd").addEventListener("click", function(){ addBundle(j, this); });
 }
 function addToBag(idx, color, size){
   var p = CATALOG[idx], found = null;
@@ -2526,21 +2598,7 @@ function bumpBag(){
     el.classList.remove("bump"); void el.offsetWidth; el.classList.add("bump");
   });
 }
-function addBundle(j, btn){
-  var p = CATALOG[state.idx], q = CATALOG[j];
-  var qSize = sizesFor(q).indexOf(state.size) !== -1 ? state.size : "M";
-  addToBag(state.idx, state.color, state.size);
-  addToBag(j, q.colors[0], qSize);
-  renderBag(); bumpBag();
-  btn.classList.add("added");
-  btn.textContent = "✓ Both in your bag — " + money(priceFor(p, state.size) + priceFor(q, qSize)) +
-    " · Bag total " + money(bagTotal());
-  var co = $("checkoutBtn");
-  co.href = deepLink(p);
-  co.textContent = "Checkout this piece at the store →";
-  co.classList.add("show");
-  $("addSub").textContent = "Both pieces are in your bag. Each one checks out on its own page at the store — open your bag for both links.";
-}
+
 $("bundleBox").addEventListener("click", function(e){
   var b = e.target.closest("[data-pair]");
   if (b) selectProduct(+b.getAttribute("data-pair"));
@@ -2867,7 +2925,11 @@ $("rateNums").addEventListener("click", function(e){
 /* ---------- bag ---------- */
 function bagQty(){ return state.bag.reduce(function(s,i){ return s + i.qty; }, 0); }
 function bagSubtotalRaw(){ return state.bag.reduce(function(s,i){ return s + i.qty * i.price; }, 0); }
-function bagTotal(){ return bagSubtotalRaw(); }
+/* Mix & Match bundle savings in the bag: any 2 save $10, any 3+ save $20.
+   Savings are honored on bundle orders (form + CashApp); single pieces
+   checking out on Printify pay their regular piece prices. */
+function bundleSavings(){ var q = bagQty(); return q >= 3 ? 20 : (q === 2 ? 10 : 0); }
+function bagTotal(){ return Math.max(0, bagSubtotalRaw() - bundleSavings()); }
 function renderBag(){
   var q = bagQty();
   [$("bagCount"), $("bagCount2"), $("bagCount3"), $("bagCount4")].forEach(function(el){ if (el) el.textContent = q; });
@@ -2875,7 +2937,8 @@ function renderBag(){
   var box = $("bagItems");
   if (!state.bag.length){
     box.innerHTML = '<div class="bag-empty"><b>Your bag is empty</b>' +
-      "Swipe the rail, tap a piece to turn it, and add the one that speaks to you.</div>";
+      "Swipe the rail, tap a piece to turn it, and add the one that speaks to you. " +
+      "Bundle tip: any 2 pieces save $10, any 3 save $20.</div>";
   } else {
     var lines = state.bag.map(function(item, i){
       var p = CATALOG[item.idx];
@@ -2903,6 +2966,15 @@ function renderBag(){
       }).join("") + "</div></div>";
   }
   $("bagSubtotal").textContent = money(bagTotal());
+  var save = bundleSavings();
+  $("bagRegularRow").hidden = !save;
+  $("bagSaveRow").hidden = !save;
+  $("drawerBundle").hidden = !save;
+  if (save){
+    $("bagRegular").textContent = money(bagSubtotalRaw());
+    $("bagSave").textContent = "−" + money(save);
+    $("drawerBundle").textContent = "Order bundle — " + money(bagTotal()) + " · pay " + CASHTAG + " on CashApp";
+  }
   var dc = $("drawerCheckout");
   dc.classList.toggle("disabled", !state.bag.length);
   if (state.bag.length){
@@ -3135,63 +3207,72 @@ $("dropForm").addEventListener("submit", function(e){
 if (!dropSignup()) setTimeout(openDropPop, 1100);
 
 /* ---------- sets & bundles ----------
-   Curated sets + mix-and-match at true regular totals (sum of piece
-   prices) — Printify Pop-Up supports no bundle pricing, promo codes or
-   tiered discounts yet, so nothing here promises a discount checkout
-   won't honor. Bundle savings coming soon via the waiting list. */
+   Real bundle pricing, ordered through the bundle form + CashApp
+   (owner confirms by text/email before printing):
+   KING+QUEEN $49.99 (save $9.99) · Full Fit $74.99 (save $9.99) ·
+   Family 3 tees $74.99, +$19.99/additional tee, +$39.99/additional
+   hoodie, family-size picker 3-8 · Mix & Match any 2 save $10,
+   any 3 save $20. Single items still checkout on Printify. */
 function idxOfSlug(slug){
   for (var i = 0; i < CATALOG.length; i++) if (CATALOG[i].slug === slug) return i;
   return -1;
 }
 var PACKS = [
   { tag:"Couples set · Christmas / Valentine's", title:"KING + QUEEN Couples Set",
-    slugs:["king","queen"],
+    slugs:["king","queen"], price:49.99, was:59.98,
     blurb:"His and hers, matched. The KING tee and the QUEEN tee together — the set that started the Kulture." },
   { tag:"Holiday pack · Christmas & New Year", title:"The Full Fit — Tee + Hoodie",
-    slugs:["sunday-swagg","jesus-since-day-one"],
+    slugs:["sunday-swagg","jesus-since-day-one"], price:74.99, was:84.98,
     blurb:"Sunday Swagg tee under the JESUS Since Day One hoodie. Layer it for church, keep it on all week." },
-  { tag:"Family set · Christmas & New Year", title:"Kingdom Family Set — 3 Tees",
-    slugs:["king","queen","god-did"],
-    blurb:"KING, QUEEN and GOD DID for the family photo. Kids pieces join the family set when they drop." }
+  { tag:"Family set · Christmas & New Year", title:"Kingdom Family Set",
+    slugs:["king","queen","god-did"], family:true,
+    blurb:"KING, QUEEN and GOD DID to start — then add a tee for everybody else in the family photo." }
 ];
-function packTotal(pack){
-  return pack.slugs.reduce(function(s, slug){
-    return s + CATALOG[idxOfSlug(slug)].price;
-  }, 0);
-}
-function addPackToBag(label, idxs, btn){
-  idxs.forEach(function(i){
-    var p = CATALOG[i];
-    addToBag(i, p.colors[0], sizesFor(p).indexOf("M") !== -1 ? "M" : sizesFor(p)[0]);
-  });
-  renderBag(); bumpBag();
-  if (btn){
-    btn.classList.add("added");
-    var orig = btn.getAttribute("data-label") || btn.textContent;
-    btn.setAttribute("data-label", orig);
-    btn.textContent = "✓ In your bag — total " + money(bagTotal());
-    setTimeout(function(){ btn.classList.remove("added"); btn.textContent = orig; }, 2600);
-  }
-  openDrawer();
-}
+var familyPeople = 3;
+function familyTotal(n){ return 74.99 + (n - 3) * 19.99; }
+function familyWas(n){ return n * 29.99; }
 function renderPacks(){
-  $("packGrid").innerHTML = PACKS.map(function(pack, n){
-    var total = packTotal(pack);
+  $("packGrid").innerHTML = PACKS.map(function(pack){
+    var price = pack.family ? familyTotal(familyPeople) : pack.price;
+    var was = pack.family ? familyWas(familyPeople) : pack.was;
+    var picker = "";
+    if (pack.family){
+      picker = '<div class="fam-picker"><div class="fam-label">Family size ' +
+        '<output id="famOut">' + familyPeople + ' people · ' + familyPeople + ' tees</output></div>' +
+        '<div class="fam-nums" role="group" aria-label="How many people in your family?">' +
+        [3,4,5,6,7,8].map(function(n){
+          return '<button type="button" data-fam="' + n + '" aria-pressed="' + (n === familyPeople) +
+            '" aria-label="' + n + ' people">' + n + "</button>";
+        }).join("") + "</div>" +
+        '<p class="fam-note">3 tees $74.99 · each additional tee +$19.99 · add a hoodie +$39.99. ' +
+        "Bigger family than 8? Email us and we&rsquo;ll build your set.</p></div>";
+    }
     return '<article class="pack"><span class="pack-tag">' + pack.tag + "</span>" +
       '<div class="pack-imgs">' + pack.slugs.map(function(slug){
         var p = CATALOG[idxOfSlug(slug)];
         return '<img src="' + productImg(p) + '" alt="' + p.title + '" loading="lazy">';
       }).join("") + "</div>" +
-      "<h3>" + pack.title + "</h3><p>" + pack.blurb + "</p>" +
-      '<div class="pack-price"><b>' + money(total) + "</b>" +
-      '<span class="soon">Regular total · bundle savings coming soon</span></div>' +
-      '<button data-pack="' + n + '">Add the set to bag — ' + money(total) + "</button></article>";
+      "<h3>" + pack.title + "</h3><p>" + pack.blurb + "</p>" + picker +
+      '<div class="pack-price"><b' + (pack.family ? ' id="famPrice"' : "") + ">" + money(price) + "</b>" +
+      '<span class="was"' + (pack.family ? ' id="famWas"' : "") + ">" + money(was) + "</span>" +
+      '<span class="save"' + (pack.family ? ' id="famSave"' : "") + ">Save " + money(was - price) + "</span></div>" +
+      '<a class="pack-order"' + (pack.family ? ' id="famOrder"' : "") + ' href="' + BUNDLE_FORM +
+        '" target="_blank" rel="noopener">Order bundle — ' +
+        '<span' + (pack.family ? ' id="famOrderPrice"' : "") + ">" + money(price) + "</span></a></article>";
   }).join("");
 }
 $("packGrid").addEventListener("click", function(e){
-  var b = e.target.closest("[data-pack]"); if (!b) return;
-  var pack = PACKS[+b.getAttribute("data-pack")];
-  addPackToBag(pack.title, pack.slugs.map(idxOfSlug), b);
+  var b = e.target.closest("[data-fam]"); if (!b) return;
+  familyPeople = +b.getAttribute("data-fam");
+  document.querySelectorAll("[data-fam]").forEach(function(x){
+    x.setAttribute("aria-pressed", +x.getAttribute("data-fam") === familyPeople);
+  });
+  var price = familyTotal(familyPeople), was = familyWas(familyPeople);
+  $("famOut").textContent = familyPeople + " people · " + familyPeople + " tees";
+  $("famPrice").textContent = money(price);
+  $("famWas").textContent = money(was);
+  $("famSave").textContent = "Save " + money(was - price);
+  $("famOrderPrice").textContent = money(price);
 });
 function mixOptions(sel, allowNone, chosen){
   var live = CATALOG.map(function(p,i){ return i; }).filter(function(i){ return CATALOG[i].live; });
@@ -3208,11 +3289,13 @@ function mixSelection(){
 }
 function renderMix(){
   var idxs = mixSelection();
-  var total = idxs.reduce(function(s,i){ return s + CATALOG[i].price; }, 0);
-  $("mixWas").textContent = (idxs.length >= 3 ? "3-piece set" : "2-piece set") + " · regular total";
-  $("mixNow").textContent = money(total);
-  $("mixSave").textContent = "Bundle savings coming soon — waiting list gets them first";
-  $("mixAdd").textContent = "Add my set to bag — " + money(total);
+  var regular = idxs.reduce(function(s,i){ return s + CATALOG[i].price; }, 0);
+  var save = idxs.length >= 3 ? 20 : 10;
+  $("mixWas").textContent = (idxs.length >= 3 ? "3-piece set" : "2-piece set") +
+    " · regular total " + money(regular);
+  $("mixNow").textContent = money(regular - save);
+  $("mixSave").textContent = "You save " + money(save) + " — bundle price via form + CashApp " + CASHTAG;
+  $("mixAdd").textContent = "Order bundle — " + money(regular - save);
 }
 function initMix(){
   mixOptions($("mixA"), false, idxOfSlug("kingdom-kulture"));
@@ -3223,10 +3306,6 @@ function initMix(){
   });
   renderMix();
 }
-$("mixAdd").addEventListener("click", function(){
-  var idxs = mixSelection();
-  addPackToBag("Mix & match set", idxs, this);
-});
 
 
 /* ---------- sort ---------- */
@@ -3392,6 +3471,13 @@ var HUMAN_HTML = '<div class="msg-actions">' +
   '<a class="ghost" href="tel:+12146319007">Call 214-631-9007</a>' +
   '<a class="ghost" href="sms:+12146319007">Text us</a>' +
   '<a class="ghost" href="https://www.instagram.com/hethebestministries/" target="_blank" rel="noopener">Instagram</a></div>';
+var BUNDLE_ACTIONS = '<div class="msg-actions">' +
+  '<a href="' + BUNDLE_FORM + '" target="_blank" rel="noopener">Order bundle &#8599;</a>' +
+  '<a class="ghost" href="' + CASHAPP + '" target="_blank" rel="noopener">Pay ' + CASHTAG + ' on CashApp &#8599;</a>' +
+  '<button type="button" class="ghost" data-chat-act="deals">All sets &amp; bundles</button></div>';
+var BUNDLE_STEPS = "<p>Ordering: <b>1)</b> tap <b>Order bundle</b> and fill out the form (set, designs, colors, sizes, shipping address); " +
+  "<b>2)</b> send the total on CashApp to <b>" + CASHTAG + "</b> with your <b>full name in the note</b>; " +
+  "<b>3)</b> we confirm by text or email <b>before printing</b>. Single pieces still checkout on Printify.</p>";
 
 function normQ(q){
   return " " + q.toLowerCase().replace(/[^a-z0-9$+ ]+/g, " ").replace(/\s+/g, " ") + " ";
@@ -3491,16 +3577,20 @@ function answerChat(raw){
       '<div class="msg-actions"><button type="button" data-chat-act="size">Open the size guide</button></div>',
       chips: ["Best sellers", "Show me hoodies", "Sets &amp; bundles"] };
 
-  if (hasAny(q, ["pay", "payment", "card", "visa", "mastercard", "apple pay", "google pay", "paypal", "secure", "safe to buy", "checkout safe"]))
-    return { html: "<p>Checkout is <b>secure and encrypted</b> on our official store on Printify &mdash; major debit and credit cards are accepted, plus any other payment options shown at checkout. <b>We never see or store your card number</b> on this site.</p>" +
-      '<div class="msg-actions"><a href="' + STORE + '" target="_blank" rel="noopener">Official store &#8599;</a></div>',
-      chips: ["How do I order?", "Shipping &amp; delivery", "Best sellers"] };
+  if (hasAny(q, ["pay", "payment", "card", "visa", "mastercard", "apple pay", "google pay", "paypal", "cashapp", "cash app", "cashtag", "secure", "safe to buy", "checkout safe"]))
+    return { html: "<p>Two ways to pay, depending on what you&rsquo;re buying:</p>" +
+      "<p><b>Single pieces:</b> secure, encrypted checkout on our official Printify store &mdash; major debit and credit cards, plus any other options shown at checkout. <b>We never see or store your card number.</b></p>" +
+      "<p><b>Bundles &amp; sets:</b> order on the bundle form, then send the total on CashApp to <b>" + CASHTAG + "</b> with your full name in the note. We confirm by text or email before printing.</p>" +
+      '<div class="msg-actions"><a href="' + BUNDLE_FORM + '" target="_blank" rel="noopener">Order bundle &#8599;</a>' +
+      '<a class="ghost" href="' + CASHAPP + '" target="_blank" rel="noopener">Pay ' + CASHTAG + ' on CashApp &#8599;</a>' +
+      '<a class="ghost" href="' + STORE + '" target="_blank" rel="noopener">Official store &#8599;</a></div>',
+      chips: ["Sets &amp; bundles", "How do I order?", "Best sellers"] };
 
   if (hasAny(q, ["how do i order", "how to order", "how does ordering", "place an order", "checkout", "buy something", "purchase"]))
     return { html: "<p>Easy, three steps:</p><ul>" +
       "<li><b>1. Pick your piece</b> &mdash; tap any design to look closer, choose color and size.</li>" +
-      "<li><b>2. Add to bag</b> here to keep your picks and totals together (sets tally at their regular totals).</li>" +
-      "<li><b>3. Checkout</b> &mdash; each piece&rsquo;s checkout link opens that exact design at our official Printify store, where you confirm color/size, enter shipping, and pay securely. Printify prints it to order and ships it to you with tracking.</li></ul>" +
+      "<li><b>2. Add to bag</b> here to keep your picks together &mdash; bagging 2 pieces saves $10, 3 saves $20, tallied right in your bag.</li>" +
+      "<li><b>3. Checkout</b> &mdash; single pieces check out at our official Printify store (confirm color/size, enter shipping, pay securely, printed to order with tracking). <b>Bundles</b> order through the bundle form + CashApp to <b>" + CASHTAG + "</b>, and we confirm by text or email before printing.</li></ul>" +
       "<p>Want me to find you a starting piece?</p>",
       chips: ["Best sellers", "Gift ideas", "Sets &amp; bundles"] };
 
@@ -3519,19 +3609,31 @@ function answerChat(raw){
     return { html: "<p>You&rsquo;ve got real people in Dallas, TX. Email, call or text &mdash; for order help, include your order number and the email you checked out with so we can find you fast.</p>" + HUMAN_HTML,
       chips: ["Track my order", "Returns", "Best sellers"] };
 
-  if (hasAny(q, ["bulk", "group", "church order", "team", "reunion", "family set", "matching family", "wholesale", "event order", "many shirts"]))
-    return { html: "<p>Family, church, team and reunion orders are exactly what the marathon is about. Start with the <b>Kingdom Family Set (3 tees, $89.97)</b> or build a mix-and-match set &mdash; bundle savings are coming soon, so sets total the regular price of each piece for now.</p>" +
-      "<p>For larger group orders, email us the design, sizes and quantities and your event date so we can plan production time (made-to-order needs a head start).</p>" +
-      '<div class="msg-actions"><button type="button" data-chat-act="deals">See sets &amp; bundles</button>' +
-      '<a class="ghost" href="mailto:fogleunlimited@muse.ai?subject=Kingdom%20Marathon%20group%20order">Email group order</a></div>',
+  if (hasAny(q, ["family of", "people in", "family pricing", "family price", "family cost", "4 people", "5 people", "6 people", "7 people", "8 people", "four people", "five people", "six people", "seven people", "eight people", "whole family", "matching family", "family set", "family bundle"]))
+    return { html: "<p>Family pricing is simple: the <b>Kingdom Family Set is 3 tees for $74.99</b>, and <b>each additional family member&rsquo;s tee is +$19.99</b> (regular $29.99). All-tee totals:</p>" +
+      "<ul><li><b>3 people &mdash; $74.99</b></li><li><b>4 people &mdash; $94.98</b></li>" +
+      "<li><b>5 people &mdash; $114.97</b></li><li><b>6 people &mdash; $134.96</b></li>" +
+      "<li><b>7 people &mdash; $154.95</b></li><li><b>8 people &mdash; $174.94</b></li></ul>" +
+      "<p>Want hoodies in the mix? Each additional hoodie is <b>+$39.99</b> (regular $54.99). Big sizes add per piece (3XL +$5 &middot; 4XL +$10 &middot; 5XL +$15). The family-size picker in Sets &amp; bundles shows your total live.</p>" +
+      BUNDLE_STEPS + BUNDLE_ACTIONS,
       cards: slugsToCards(["king", "queen", "god-did"], size, color),
       chips: ["Sets &amp; bundles", "Kids &amp; baby", "Talk to a human"] };
 
-  if (hasAny(q, ["deal", "bundle", "discount", "sale", "coupon", "promo", "save", "offer", "couple", "king and queen", "king queen", "his and hers"]))
-    return { html: "<p>Straight talk: <b>bundle savings and promo codes aren&rsquo;t live yet</b> &mdash; they&rsquo;re coming, and the waiting list gets them first. For now every set totals its regular prices, exactly what checkout charges: <b>KING + QUEEN Couples Set $59.98</b>, Full Fit tee + hoodie <b>$84.98</b>, Kingdom Family Set (3 tees) <b>$89.97</b>.</p>" +
-      '<div class="msg-actions"><button type="button" data-chat-act="pack0">Add KING + QUEEN set to bag — $59.98</button>' +
-      '<button type="button" class="ghost" data-chat-act="deals">All sets &amp; bundles</button>' +
-      '<button type="button" class="ghost" data-chat-act="drop">Join the waiting list</button></div>',
+  if (hasAny(q, ["bulk", "group", "church order", "team", "reunion", "wholesale", "event order", "many shirts"]))
+    return { html: "<p>Family, church, team and reunion orders are exactly what the marathon is about. Families of 3&ndash;8 run on the <b>Kingdom Family Set &mdash; 3 tees $74.99, +$19.99 per additional tee, +$39.99 per additional hoodie</b> (4 people $94.98 &middot; 6 people $134.96 &middot; 8 people $174.94, all tees).</p>" +
+      "<p>For larger group orders (9+ people, church, team, reunion), email us the design, sizes, quantities and your event date so we can plan production time &mdash; made-to-order needs a head start.</p>" +
+      BUNDLE_ACTIONS +
+      '<div class="msg-actions"><a class="ghost" href="mailto:fogleunlimited@muse.ai?subject=Kingdom%20Marathon%20group%20order">Email group order</a></div>',
+      cards: slugsToCards(["king", "queen", "god-did"], size, color),
+      chips: ["Sets &amp; bundles", "Kids &amp; baby", "Talk to a human"] };
+
+  if (hasAny(q, ["deal", "bundle", "discount", "sale", "coupon", "promo", "save", "offer", "couple", "king and queen", "king queen", "his and hers", "full fit", "mix and match", "mix match"]))
+    return { html: "<p>Bundle savings are live &mdash; here&rsquo;s the board:</p>" +
+      "<ul><li><b>KING + QUEEN Couples Set &mdash; $49.99</b> (save $9.99)</li>" +
+      "<li><b>Full Fit Tee + Hoodie &mdash; $74.99</b> (save $9.99)</li>" +
+      "<li><b>Kingdom Family Set &mdash; 3 tees $74.99</b>, +$19.99 per additional tee, +$39.99 per additional hoodie (4 people $94.98 &middot; 5 $114.97 &middot; 6 $134.96 &middot; 7 $154.95 &middot; 8 $174.94)</li>" +
+      "<li><b>Mix &amp; Match &mdash; any 2 pieces save $10, any 3 save $20</b></li></ul>" +
+      BUNDLE_STEPS + BUNDLE_ACTIONS,
       cards: slugsToCards(["king", "queen"], size, color),
       chips: ["Gift ideas", "Best sellers", "Shipping &amp; delivery"] };
 
@@ -3541,7 +3643,7 @@ function answerChat(raw){
         cards: slugsToCards(["god-dad", "king", "jesus-since-day-one"], size, color),
         chips: ["Sets &amp; bundles", "Help me pick a size", "Shipping &amp; delivery"] };
     else if (hasAny(q, ["mom", "mother", "wife", "girlfriend", "for her", "valentine"]))
-      return { html: "<p>For her: <b>QUEEN</b> is the one people ask about first, with Christian Baddie and Self Love right behind it. Couples move? The KING + QUEEN set runs $59.98 for both tees. Order ahead &mdash; made-to-order typically runs about 1&ndash;2 weeks total.</p>",
+      return { html: "<p>For her: <b>QUEEN</b> is the one people ask about first, with Christian Baddie and Self Love right behind it. Couples move? The KING + QUEEN Couples Set is $49.99 for both tees (save $9.99) through the bundle form + CashApp. Order ahead &mdash; made-to-order typically runs about 1&ndash;2 weeks total.</p>",
         cards: slugsToCards(["queen", "christian-baddie", "self-love"], size, color),
         chips: ["Sets &amp; bundles", "Help me pick a size", "Shipping &amp; delivery"] };
     else
@@ -3551,7 +3653,7 @@ function answerChat(raw){
 
   if (budget !== null || hasAny(q, ["cheap", "budget", "affordable", "under $", "price", "how much", "cost"]))
     if (budget !== null && budget < 29.99)
-      return { html: "<p>Our live pieces start at <b>$29.99</b> for tees &mdash; nothing live under $" + budget + " yet, and I won&rsquo;t pretend otherwise. Bundle savings are coming soon &mdash; join the waiting list and you&rsquo;ll get them first. Want to see the tees meanwhile?</p>",
+      return { html: "<p>Our live pieces start at <b>$29.99</b> for tees &mdash; nothing live under $" + budget + " yet, and I won&rsquo;t pretend otherwise. Bundles help though: KING + QUEEN together is $49.99, and any 2 pieces save $10 through the bundle form + CashApp. Want to see the tees meanwhile?</p>",
         cards: slugsToCards(["kingdom-kulture", "faith-over-fear", "god-did"], size, color),
         chips: ["Sets &amp; bundles", "Best sellers"] };
     else if (budget !== null && budget < 54.99)
@@ -3559,7 +3661,7 @@ function answerChat(raw){
         cards: slugsToCards(["sunday-swagg", "god-did", "kingdom-kulture"], size, color),
         chips: ["Sets &amp; bundles", "Show me hoodies", "Gift ideas"] };
     else
-      return { html: "<p>Tees are <b>$29.99</b>, hoodies <b>$54.99</b> (3XL +$5 &middot; 4XL +$10 &middot; 5XL +$15), and sets total their regular prices &mdash; bundle savings coming soon. " +
+      return { html: "<p>Tees are <b>$29.99</b>, hoodies <b>$54.99</b> (3XL +$5 &middot; 4XL +$10 &middot; 5XL +$15). Bundles save real money: KING + QUEEN $49.99, Full Fit tee + hoodie $74.99, Family Set 3 tees $74.99 (+$19.99 per extra tee), Mix &amp; Match any 2 save $10 / any 3 save $20 &mdash; ordered on the bundle form, paid on CashApp to <b>" + CASHTAG + "</b>. " +
           (budget ? "With <b>$" + budget + "</b> you can run a hoodie or a two-tee set &mdash; here&rsquo;s where I&rsquo;d start:" : "Here&rsquo;s where I&rsquo;d start:") + "</p>",
         cards: slugsToCards(["jesus-since-day-one", "sunday-swagg", "queen"], size, color),
         chips: ["Sets &amp; bundles", "Best sellers", "Gift ideas"] };
@@ -3697,11 +3799,6 @@ $("chatMsgs").addEventListener("click", function(e){
   if (a === "bag"){ closeChat(); openDrawer(); }
   else if (a === "drop"){ closeChat(); openDropPop(); }
   else if (a === "seeall"){ closeChat(); openSeeAll(); }
-  else if (a === "pack0"){
-    closeChat();
-    var pack = PACKS[0];
-    addPackToBag(pack.title, pack.slugs.map(idxOfSlug), null);
-  }
   else if (a.indexOf("legal-") === 0){ openLegal(a.slice(6)); }
   else if (a === "size" || a === "faq" || a === "deals"){
     closeChat();
