@@ -277,6 +277,69 @@ footer a{font-weight:700}
 .stage-tools button{flex:1;min-height:48px;border-radius:999px;border:1px solid var(--line);
   background:var(--surface);font-weight:800;font-size:13.5px;padding:0 14px}
 .stage-tools button[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+/* ---------- exploded / pull-it-apart configurator view (Dec 18) ----------
+   Adapted from the reel Anzio sent: drag-to-rotate 3D product, smooth
+   color morph, and an Exploded view where the piece pulls apart into
+   labeled layers. Clothing version: the real design close-up lifts off
+   the real garment front, which lifts off the real clean back. Same
+   item, same selected color, real photos only — nothing invented. */
+.stage.exploded-on .stage-flip{opacity:0;pointer-events:none}
+.stage.exploded-on .stage-label{opacity:0}
+.exploded{position:absolute;inset:0;z-index:2;opacity:0;visibility:hidden;
+  transition:opacity .45s ease,visibility .45s;--peel:0;perspective:1200px;
+  background:radial-gradient(120% 90% at 50% 30%,#fffdf6 0%,var(--panel) 55%,var(--panel2) 100%)}
+.stage.exploded-on .exploded{opacity:1;visibility:visible}
+.ex-stack{position:absolute;inset:6% 8% 17%;transform-style:preserve-3d;
+  transform:rotateX(calc(var(--peel) * 14deg)) rotateY(calc(var(--peel) * -16deg))}
+.stage.exploded-on .ex-stack{animation:exSway 7s ease-in-out infinite alternate}
+@keyframes exSway{from{margin-left:-6px}to{margin-left:6px}}
+.ex-layer{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+  transition:transform .18s linear;will-change:transform}
+.ex-layer img{max-width:78%;max-height:100%;object-fit:contain;
+  filter:drop-shadow(0 22px 26px rgba(30,28,20,.28))}
+.ex-back{transform:translate(calc(var(--peel) * 13%),calc(var(--peel) * 7%)) scale(calc(1 - var(--peel) * .1));opacity:calc(.25 + var(--peel) * .75)}
+.ex-front{transform:translate(calc(var(--peel) * -4%),calc(var(--peel) * -2%))}
+.ex-design{transform:translate(calc(var(--peel) * -22%),calc(var(--peel) * -13%)) scale(calc(.62 + var(--peel) * .38));opacity:var(--peel)}
+.ex-design .ex-crop{width:min(46%,240px);aspect-ratio:1;border-radius:22px;overflow:hidden;
+  border:3px solid #fff;box-shadow:0 24px 44px rgba(30,28,20,.32);background:var(--panel)}
+.ex-design .ex-crop img{width:100%;height:100%;max-width:none;object-fit:cover;
+  object-position:center 38%;transform:scale(1.9);filter:none}
+.ex-tag{position:absolute;z-index:3;background:rgba(20,20,18,.92);color:#f5f3ec;
+  font-size:11.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;
+  padding:7px 12px;border-radius:999px;white-space:nowrap;opacity:0;
+  transform:translateY(8px);transition:opacity .4s ease,transform .4s ease;pointer-events:none}
+.ex-tag b{color:#e8c87a}
+.stage.exploded-on .ex-tag{opacity:calc(var(--peel) * 1);transform:none}
+.ex-tag-design{left:4%;top:9%}
+.ex-tag-front{right:4%;top:42%}
+.ex-tag-back{right:6%;bottom:24%}
+.ex-line{position:absolute;z-index:1;height:2px;background:repeating-linear-gradient(90deg,var(--gold) 0 6px,transparent 6px 12px);
+  opacity:calc(var(--peel) * .85);transform-origin:left center;pointer-events:none}
+.ex-line-a{left:26%;top:24%;width:34%;transform:rotate(24deg)}
+.ex-line-b{left:52%;top:56%;width:30%;transform:rotate(18deg)}
+.ex-controls{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);z-index:4;
+  display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:999px;
+  padding:10px 18px;box-shadow:0 10px 28px rgba(30,28,20,.16);width:min(92%,430px)}
+.ex-controls span{font-size:11px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.ex-controls input[type=range]{flex:1;accent-color:var(--ink);height:28px;cursor:pointer}
+#explodedBtn{border-color:#d9c98a;background:var(--gold-soft)}
+#explodedBtn[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+#explodedBtn.pulse{animation:exPulse 1.6s ease-in-out 3}
+@keyframes exPulse{0%,100%{box-shadow:0 0 0 0 rgba(201,162,39,0)}50%{box-shadow:0 0 0 7px rgba(201,162,39,.28)}}
+@media (max-width:620px){
+  .ex-stack{inset:5% 4% 19%}
+  .ex-layer img{max-width:86%}
+  .ex-tag{font-size:10px;padding:6px 9px}
+  .ex-tag-front{top:38%}
+  .stage-tools{flex-wrap:wrap}
+  .stage-tools button{flex:1 1 30%}
+}
+@media (prefers-reduced-motion:reduce){
+  .stage.exploded-on .ex-stack,#explodedBtn.pulse{animation:none}
+  .exploded,.ex-layer,.ex-tag{transition:none}
+}
+
 
 .info-col{display:flex;flex-direction:column;gap:22px}
 .eyebrow{font-size:11.5px;font-weight:800;letter-spacing:.26em;text-transform:uppercase;color:var(--gold)}
@@ -1500,6 +1563,24 @@ footer a{font-weight:700}
         </div>
         <button class="stage-nav prev" id="dPrev" aria-label="Previous piece">‹</button>
         <button class="stage-nav next" id="dNext" aria-label="Next piece">›</button>
+        
+        <div class="exploded" id="exploded" aria-hidden="true">
+          <div class="ex-stack" id="exStack">
+            <div class="ex-layer ex-back"><img id="exBackImg" alt=""></div>
+            <div class="ex-layer ex-front"><img id="exFrontImg" alt=""></div>
+            <div class="ex-layer ex-design"><div class="ex-crop"><img id="exDesignImg" alt=""></div></div>
+          </div>
+          <div class="ex-line ex-line-a" aria-hidden="true"></div>
+          <div class="ex-line ex-line-b" aria-hidden="true"></div>
+          <span class="ex-tag ex-tag-design"><b>01</b> The design</span>
+          <span class="ex-tag ex-tag-front"><b>02</b> <span id="exFrontTag">The garment</span></span>
+          <span class="ex-tag ex-tag-back"><b>03</b> <span id="exBackTag">Clean back</span></span>
+          <div class="ex-controls">
+            <span>Pull it apart</span>
+            <input type="range" id="peelRange" min="0" max="100" value="0" aria-label="Pull the piece apart into layers">
+            <span>Drag</span>
+          </div>
+        </div>
         <div class="stage-label" id="stageLabel">Front — swipe to turn</div>
       </div>
       <div class="stage-tools">
@@ -1507,6 +1588,7 @@ footer a{font-weight:700}
         <button id="backViewBtn" aria-pressed="false">Back</button>
         <button id="zoomBtn" aria-pressed="false">Look closer</button>
         <button id="wornBtn" aria-pressed="false" hidden>See it worn</button>
+        <button id="explodedBtn" aria-pressed="false">✦ Pull it apart</button>
       </div>
       <div class="gallery" id="gallery" role="group" aria-label="Product photos — folded, front, back, design close-up"></div>
     </div>
@@ -2745,6 +2827,7 @@ function buildGallery(p){
   }).join("");
 }
 function applyView(view, slideDir){
+  if (state.exploded) setExploded(false);
   var p = CATALOG[state.idx];
   var views = galleryViews(p);
   if (!views.some(function(v){ return v.id === view; })) view = "front";
@@ -2801,6 +2884,61 @@ $("gallery").addEventListener("click", function(e){
   if (t) applyView(t.getAttribute("data-view"));
 });
 
+
+/* ---------- exploded / pull-it-apart view ---------- */
+var exAnim = null;
+function setPeel(v){
+  v = Math.max(0, Math.min(1, v));
+  $("exploded").style.setProperty("--peel", v);
+  $("peelRange").value = Math.round(v * 100);
+}
+function fillExploded(){
+  var p = CATALOG[state.idx];
+  var front = productImg(p, state.color);
+  var back = backImg(p, state.color);
+  $("exFrontImg").src = front;
+  $("exFrontImg").alt = p.title + " — front, " + state.color;
+  $("exDesignImg").src = front;
+  $("exDesignImg").alt = p.title + " — design close-up";
+  $("exBackImg").src = back || front;
+  $("exBackImg").alt = p.title + (back ? " — back, " + state.color : " — product photo");
+  $("exFrontTag").textContent = p.type + " · " + state.color;
+  $("exBackTag").textContent = back ? "Clean back" : "Full piece";
+}
+function setExploded(on, animate){
+  state.exploded = on;
+  var stage = $("stage");
+  stage.classList.toggle("exploded-on", on);
+  $("exploded").setAttribute("aria-hidden", !on);
+  $("explodedBtn").setAttribute("aria-pressed", on);
+  $("explodedBtn").textContent = on ? "Put it back together" : "✦ Pull it apart";
+  if (exAnim) cancelAnimationFrame(exAnim);
+  if (!on){ setPeel(0); return; }
+  fillExploded();
+  if (reduced || animate === false){ setPeel(1); return; }
+  /* peel open like the reel: layers slide apart, labels fade in */
+  var start = null;
+  setPeel(0);
+  function step(ts){
+    if (!state.exploded) return;
+    if (!start) start = ts;
+    var t = Math.min(1, (ts - start) / 1150);
+    var eased = 1 - Math.pow(1 - t, 3);
+    setPeel(eased);
+    if (t < 1) exAnim = requestAnimationFrame(step);
+  }
+  exAnim = requestAnimationFrame(step);
+}
+$("explodedBtn").addEventListener("click", function(){
+  $("explodedBtn").classList.remove("pulse");
+  setExploded(!state.exploded);
+});
+$("peelRange").addEventListener("input", function(e){
+  if (exAnim) cancelAnimationFrame(exAnim);
+  setPeel(e.target.value / 100);
+});
+/* keep layers in the selected color / piece while exploded */
+var _renderDetailBase = renderDetail;
 function renderDetail(){
   var p = CATALOG[state.idx];
   if (p.colors.indexOf(state.color) === -1) state.color = p.colors[0];
@@ -2810,6 +2948,7 @@ function renderDetail(){
   $("checkoutBtn").href = deepLink(p);
   $("checkoutBtn").textContent = "Checkout this piece at the store →";
   $("dBack").innerHTML = backHTML(p, state.color);
+  if (state.exploded) fillExploded();
   $("dSoonTag").hidden = p.live;
 
   var list = detailList(), pos = list.indexOf(state.idx);
@@ -2973,6 +3112,7 @@ function detailStep(dir){
 $("dPrev").addEventListener("click", function(){ detailStep(-1); });
 $("dNext").addEventListener("click", function(){ detailStep(1); });
 $("frontBtn").addEventListener("click", function(){ applyView("front"); });
+if (!reduced) setTimeout(function(){ var b=$("explodedBtn"); if(b && !state.exploded) b.classList.add("pulse"); }, 900);
 $("backViewBtn").addEventListener("click", function(){ applyView("back"); });
 $("zoomBtn").addEventListener("click", function(){ setZoom(!state.zoom); });
 $("wornBtn").addEventListener("click", function(){
@@ -2986,7 +3126,7 @@ $("wornBtn").addEventListener("click", function(){
 (function(){
   var stage = $("stage"), flip = $("stageFlip"), drag = null;
   stage.addEventListener("pointerdown", function(e){
-    if (e.target.closest("button")) return;
+    if (e.target.closest("button") || e.target.closest(".ex-controls")) return;
     drag = { x: e.clientX, dx: 0, t: Date.now() };
     flip.classList.add("no-anim");
     stage.setPointerCapture(e.pointerId);
